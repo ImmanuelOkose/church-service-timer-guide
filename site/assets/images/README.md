@@ -14,6 +14,8 @@ For the 0.38.0 handbook, every file in the tables was compared, by its colour va
 
 For the 0.39.0 handbook, every file in the tables was compared, by its colour values (red, green, blue and alpha), with the preview in the app's release 0.39.0 (release/0.39.0, c45bedd). The navigation now has Screens and a new order, so most screens that show it had changed. 49 were copied again: live.png, standing-by.png, print.png, practice.png, reports.png, screens-devices.png, update-notice.png, whats-new-notice.png, send-message-stage.png, desktop-mission-control.png, desktop-mission-control-large.png, desktop-live-home.png, desktop-three-panes.png, desktop-dial.png, desktop-keys.png, desktop-ready-mission-control.png, desktop-ready-three-panes.png, desktop-ready-dial.png, desktop-ready-keys.png, desktop-ready-classic.png, desktop-three-panes-laptop.png, second-screen-live.png, second-screen-settings.png, stage-simulator.png, shortcuts.png, commands.png, default-end-screen-pc.png, desktop-classic-narrow.png, desktop-classic-1024.png, desktop-three-panes-1366.png, update-notice-pc.png, whats-new-notice-pc.png, programs-desktop.png, reports-dates.png, overtime-alert.png, finish-tiles.png, finish-tiles-phone.png, finish-console-live.png, finish-denim-live.png, papery-live.png, keep-awake.png, send-message-too-wide.png, slides-page.png, slides-page-phone.png, slides-add-song.png, slides-backgrounds.png, slides-live-button.png, slides-live-button-pc.png and desktop-classic.png (scaled again from its preview with Lanczos resampling). The rest matched. reports-desktop.png, which is rendered for the handbook, was not rendered again, so its header still shows the old tab order; mini-timer.png has no navigation and was not rendered again. papery-appearance.png has no matching preview in this release (the file named in the second table is not in test/goldens/finish) and was left as it was. Thirteen were added, listed in the fifth table. All were saved without changing a pixel and re-compressed without loss with Pillow.
 
+For the 0.40.0 handbook, every file in the tables was compared, by its colour values (red, green, blue and alpha), with the preview on the app's main branch (3fe9be0, the third test version of 0.40.0). The Slides page was rebuilt, so every Slides picture had changed, and the drop shadow behind the words changed the slides themselves. 17 were copied again: live.png, no-end-screen-phone.png, no-end-screen-pc.png, finish-tiles.png, finish-tiles-phone.png, finish-console-live.png, screens-scene-in-editor.png, slides-page.png, slides-page-phone.png, slides-add-song.png, slides-announcement.png, slides-aurora.png, slides-photo.png, slides-backgrounds.png, slides-countdown-corner.png, slides-cue-over-slide.png and slides-rows-open.png. desktop-classic.png, scaled from its preview with Lanczos resampling, was compared after scaling and had not changed. The rest matched, including commands.png and slides-linen.png (Linen has no shadow). reports-desktop.png and mini-timer.png are rendered for the handbook and were not rendered again. papery-appearance.png still has no matching preview and was left as it was. Three were removed because the screens they showed no longer exist in the app: slides-ready-tray.png (the Ready tray, now Today's plan), slides-bible-did-you-mean.png (the Add Bible verses form, now the search box) and slides-bible-verse.png (replaced by the Bible pictures in the sixth table). Sixteen were added, listed in the sixth table. The previews show the Flat finish and a Dim of 40%, which are the settings the test uses; a new install starts on Cashmere and Dim starts at 70%. All were saved without changing a pixel and re-compressed without loss with Pillow.
+
 ## Phone and tablet
 
 | Public filename | Original fixture |
@@ -129,7 +131,6 @@ For the 0.39.0 handbook, every file in the tables was compared, by its colour va
 | slides-page.png | lyrics-page-1366.png |
 | slides-page-phone.png | lyrics-page-phone.png |
 | slides-add-song.png | lyrics-add-song.png |
-| slides-bible-verse.png | lyrics-scripture.png |
 | slides-announcement.png | lyrics-announcement.png |
 | slides-aurora.png | lyrics-slide-aurora.png |
 | slides-photo.png | lyrics-slide-photo-northern-lights.png |
@@ -150,12 +151,31 @@ For the 0.39.0 handbook, every file in the tables was compared, by its colour va
 | screens-cues-on.png | screens-1920-room-cues-on.png |
 | slides-cue-over-slide.png | screens-slide-cue-banner-wide.png |
 | slides-rows-open.png | slides-rows-open-1366.png |
-| slides-ready-tray.png | scripture-ready-tray-1366.png |
-| slides-bible-did-you-mean.png | lyrics-editor-bible-choices-phone.png |
 | keep-awake-choices-phone.png | settings-screen-awake-menu-phone.png |
 | new-program-clock-phone.png | new-program-ends-on-clock-phone.png |
 | finish-cards-denim-phone.png | finish/cards-settings-denim-phone.png |
 | finish-dialog-denim.png | finish/dialog-end-service-denim.png |
+
+## Added for 0.40.0
+
+| Public filename | Original fixture |
+| --- | --- |
+| slides-plan.png | plan-1366.png |
+| slides-plan-phone.png | plan-phone.png |
+| slides-plan-paste.png | plan-paste-1366.png |
+| slides-panic-chooser.png | screens-now-panic-chooser-1366.png |
+| slides-passage-shown.png | plan-shown-1366.png |
+| slides-passage-beyond.png | screens-now-beyond-1366.png |
+| slides-verses-fill.png | scripture-stage-four-verses.png |
+| slides-verses-beyond-stage.png | scripture-stage-beyond.png |
+| slides-standby-row.png | standby-row-1366.png |
+| slides-song-sections.png | library-song-sections-1366.png |
+| slides-shadow-on.png | lyrics-shadow-on-bright.png |
+| slides-shadow-off.png | lyrics-shadow-off-bright.png |
+| slides-library.png | library-1366.png |
+| slides-library-select.png | library-bulk-1366.png |
+| slides-announcement-dates.png | library-announcement-dates-1366.png |
+| slides-import-clash.png | library-import-clash-1366.png |
 
 ## Adding or replacing an image
 
