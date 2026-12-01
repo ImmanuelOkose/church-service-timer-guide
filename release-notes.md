@@ -2,6 +2,61 @@
 
 What changed in each version of Church Service Timer, newest first, in short. Update every phone, tablet and PC your team uses to the same version: from 0.28, program files, backups and sent programs can't be opened by 0.27 or earlier.
 
+## 0.40.0 · 1 December 2026
+
+**New: Today's plan**
+
+- **Today's plan replaces the Ready tray.** The songs, passages and announcements of this service, in order, in the middle of the Slides page. Add a song, announcement or saved passage with the plus button on its row in the Library, or a passage you found by search with **Ctrl+Enter** or the small button on the result. See [Plan the service and keep the Library](plan-the-service-and-keep-the-library.html).
+- **One line for each item.** The drag dots, its number (a tick once it has been shown), the title with a grey line under it, **NEXT**, move up, move down, a **⋮** menu and **Send**. A passage's menu has **+ next verse**, **Whole chapter**, **Save to Library** and **Remove from the plan**. A song's or announcement's has **Edit** and **Remove from the plan**. On a narrow phone the move buttons are in the menu.
+- **Drag a row from anywhere.** On a computer, press and drag. On a phone, press and hold, then drag. The row you hold is a small lifted card, and the window no longer turns white while you drag with a finish on.
+- **Next in plan.** **Next** still stops at the last slide of a song and never jumps to another item by itself. **Next in plan** (the **N** key, a button above the plan, and Commands) shows the first item not shown yet. **NEXT** skips what is done. When everything has been shown it says **End of the plan**.
+- **Paste the preacher's references.** Paste `John 3:16; Rom 8:28-30, Ps 23`, or one reference to a line. The app understands short names, spelling slips, "v." and "vv.", and a bare number after a reference. A list shows what it understood and what to fix, and **Add** puts the understood ones on the end of the plan. The plan's **⋮** menu also has **Save as a set** and **Clear the plan**.
+- **Kept for one service.** The plan is kept on the device, so a crash in the middle of a service does not lose it. It is not in backups. When a service starts on a later day, it offers **Clear the plan** or **Keep it for today**.
+
+**Bible passages**
+
+- **Enter shows a passage on the screens.** With **Enter sends to the screens** on, which is the start, **Enter** or a tap on a result shows the passage and keeps it under Recent. **Ctrl+Enter**, or the small button on the result, adds it to Today's plan without showing it. A small **i** beside the switch explains the keys. See [Show words with Slides](show-words-with-slides.html).
+- **Type just a verse number.** After John 3:16-18, typing `18`, `18-20` or `4:2` stays in that book and chapter.
+- **Recent passages.** The last ten passages you showed are under the box. **Clear** empties them and an **x** on each takes one off.
+- **Verses per slide.** In **Look**: **Fill the screen** (the start), **One verse**, **Two** or **Three**. Each verse starts with a small raised number.
+- **Next carries on past the passage,** one verse at a time, and **Previous** goes back the same way. The screens' footer says the passage you asked for on the left and the verses showing on the right. Your page shows a **Beyond the passage** tag.
+- **Paste from another translation** is on the **Bible verses** tab. The buttons at the foot of the Library are now **+ Song** and **+ Announcement**, because the search box finds and saves King James passages.
+
+**Standby, Panic and Go back**
+
+- **Standby.** What the screens show after **Clear**: **Logo**, **Welcome**, **Clock**, **Countdown** (the start, as before) or **Sermon title**. It is one choice for the whole app.
+- **Panic (P).** One key, or the **Panic** button, puts a safe screen on every screen at once. Press and hold the button, or right-click it, to choose what it shows: **Automatic**, **Logo**, **Sermon title**, **Welcome**, **Clock** or **Black**. The same choice is in **Standby**.
+- **Go back (Backspace).** Puts the screens back as they were before the last change. The last 30 are kept.
+- **The Next box** shows a small picture of the slide **Next** will put up.
+
+**The Library**
+
+- **Sort, tags and Archive.** Sort by **Last used** or **Name**. Give items tags and tap a tag to narrow the list. **Archive** puts a song away without deleting it, and **Archived and expired** shows what is left out.
+- **Select several rows and act on them,** with **Undo** (**Ctrl+Z**) for each change, also after deleting a single song. A message with a button, such as Undo, now leaves after about six seconds and has an **x**.
+- **Songs in named sections** with an **Order of play**. Type a chorus once. Paste a whole song and it is split into sections by itself. **Most lines on a slide** shares a long section evenly. A title that is already there is caught.
+- **Announcements can have dates.** **Show from** and **Until**. Outside those days an announcement waits under **Archived and expired**.
+- **Sets of Bible passages.** **Save as a set** keeps a plan's passages together in order.
+- **Editing during a service is safe.** The screens do not change until you save. **Restore an earlier version** brings back one of the last five saves.
+- **Export and Import** of the whole Library, or of the rows you tick. If titles clash, it asks: **Keep both**, **Replace** or **Skip them**.
+- **The Library by keyboard.** Arrows, **Enter**, **F2**, **Delete** and **Ctrl+A**. It holds up to 2,000 items.
+
+**On the screens now**
+
+- **Easier to read in a hurry.** A **LIVE**, **STANDBY** or **BLACK** label, a button naming the screens that show slides, and a bar with one mark for each slide. Click a mark to go to that slide.
+- **Next is the big button,** with **Previous** beside it. **Clear**, **Black**, **Panic** and **Go back** are one strip.
+- **Screens, Background, Look and Standby** are one strip of four. Tap one to open it below. Only one is open at a time.
+- **The page fits a 1366 × 768 laptop** with nothing to scroll while a service runs.
+
+**Looks and finishes**
+
+- **Drop shadow.** A new switch in **Look**, on to begin with. A soft shadow behind the words keeps them readable on a bright picture. Linen never has one. The countdown, the cue band and the clock are unchanged. A phone on an older version keeps the lighter shadow it had.
+- **A new install starts on Cashmere.** Nothing changes for anyone already using the app. Flat is still a choice, and **Reset** in Saved looks now returns to Cashmere. See [Make the workspace yours](make-the-workspace-yours.html).
+- **Finishes are lighter** to scroll and to move between pages, and the first visit to Reports or Settings no longer stutters on an older computer.
+
+**Backups**
+
+- **A backup that uses the new Library features needs 0.40.0 or later.** That means tags, archived items, song sections, announcement dates or sets. An earlier version refuses it and changes nothing. A backup without them is unchanged. Your Standby and Panic choices travel with the look. The plan, Recent passages and earlier versions of songs stay on the device.
+
 ## 0.39.0 · 24 November 2026
 
 **New: Screens**
