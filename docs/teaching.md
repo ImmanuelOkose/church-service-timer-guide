@@ -1,10 +1,10 @@
 # Church Service Timer — operator teaching guide
 
-For app **0.39.0** on Android and Windows · Prepared **24 November 2026** · Creator **I-Proton**
+For app **0.40.0** on Android and Windows · Prepared **1 December 2026** · Creator **I-Proton**
 
 This handbook teaches a new operator to prepare a program, run its timer, communicate discreetly with the stage, recover from common interruptions, and close the service with a useful report. Keep it beside the phone or the PC during your first rehearsal. Screenshots use example data from automated app previews; they are illustrations, not evidence that a particular physical display is connected.
 
-**This handbook is for 0.39.0.** What 0.39.0 adds is listed at the top of the [release notes](release-notes.html). On a phone or PC still on 0.38.0 or earlier, those parts of this handbook do not apply until you update.
+**This handbook is for 0.40.0.** What 0.40.0 adds is listed at the top of the [release notes](release-notes.html). On a phone or PC still on 0.39.0 or earlier, those parts of this handbook do not apply until you update.
 
 **The same app runs on a phone, a tablet and a Windows PC.** Programs, reports, settings and backups are the same everywhere. Where a step differs, this guide says "tap" for a phone or tablet and "click" for a PC, as the app itself does.
 
@@ -19,7 +19,7 @@ On a tablet or a PC the app has six main places, in this order: **Live, Slides, 
 | Tab | Use it for |
 | --- | --- |
 | Live | Start and operate a service or a Quick timer, inspect output, send cues and messages, share to screens or join a service. |
-| Slides | Keep song words, Bible verses and announcements in a Library, search the Bible, and show them on the screens. See [Show words with Slides](#15-show-words-with-slides). |
+| Slides | Keep song words, Bible verses and announcements in a Library, search the Bible, line up today's songs and readings in Today's plan, and show them on the screens. See [Show words with Slides](#15-show-words-with-slides) and [Plan the service and keep the Library](#16-plan-the-service-and-keep-the-library). |
 | Screens | One page for every screen: sort them into groups, choose what each group shows, and save scenes. Tablet and PC only; on a phone it is a button on Live. See [Choose what every screen shows](#06-choose-the-right-display). |
 | Programs | Create reusable plans, arrange segments, add speakers and private notes, choose what each program shows when it ends, keep a segment library and version history. |
 | Reports | Review completed services, compare durations, add review notes, export, share and print records. |
@@ -79,7 +79,7 @@ The app runs on phones and tablets with **Android 7.0 or later**.
 1. On the phone, open the [download page](https://github.com/ImmanuelOkose/church-service-timer-guide/releases/latest) and download the file ending in `.apk`. From 0.35.0, the lines under each release's notes say which file is for Android and which is for Windows, and how to install each.
 2. Open the downloaded file. Android asks whether to allow installs from your browser or file manager; allow it for this install.
 3. Open **Church Service Timer**. It starts on Live with the **LED simulator**, so nothing reaches a real stage until you choose a display.
-4. Check the version in **Settings › About**. This guide describes 0.39.0. An earlier version does not have what the [release notes](release-notes.html) list under 0.39.0, so update it first.
+4. Check the version in **Settings › About**. This guide describes 0.40.0. An earlier version does not have what the [release notes](release-notes.html) list under 0.40.0, so update it first.
 
 ### Allow what the app asks for
 
@@ -104,6 +104,7 @@ Update every phone, tablet and PC your team uses together.
 - A backup or program file in which a program, or the default, is set to end on the **Clock** needs 0.35 or later to open. Earlier versions need an end screen and refuse the file. Programs and backups you already have are unchanged.
 - A backup that holds songs, Bible verses or announcements in its Slides Library needs 0.38.0 or later to open. A backup with none, and every program file, is unchanged, so earlier versions open them as before.
 - Screens, groups and scenes need 0.39.0 on the host. Groups and scenes travel in backups when you have scenes, and a backup that holds scenes needs 0.39.0 or later to open. Which screen is in which group stays on each device. A paired phone or tablet still on 0.38.0 or earlier does not know **Slides and timer** and shows the countdown instead.
+- A backup, or a saved setup, whose Slides Library uses tags, archived items, song sections, announcement dates or sets needs 0.40.0 or later to open. An earlier version refuses it and changes nothing. A backup that does not use any of them opens as before. See [Plan the service and keep the Library](#16-plan-the-service-and-keep-the-library).
 - Slides need 0.38.0 on the host. A paired phone or tablet or a web screen still on 0.37.0 or earlier does not know slides, and keeps showing the countdown. See [Show words with Slides](#15-show-words-with-slides).
 - Nothing in 0.37.0 changed programs or backups.
 - The new stage looks need 0.37.0 on the screen as well as on the host (see [What a stage screen looks like](#06-choose-the-right-display)). A paired phone or tablet still on 0.36.0 or earlier shows the plain clock, not the flip clock, and, set to **Up next only**, it shows the segment name under the timer. A web screen always matches the app. A new screen with an older host shows the flip clock in white on black, with its own day and date.
@@ -121,7 +122,7 @@ Update every phone, tablet and PC your team uses together.
 
 A test (beta) version, such as 0.36.0-beta.1, is never offered as an update. You will not see one unless you were given it on purpose; if you are running one, you are still offered the real version that follows it.
 
-Installing a newer version over the old one keeps your programs, reports and settings. Export a backup first all the same; see [Protect data and manage the LED device](#21-protect-data-and-manage-the-led-device).
+Installing a newer version over the old one keeps your programs, reports and settings. Export a backup first all the same; see [Protect data and manage the LED device](#22-protect-data-and-manage-the-led-device).
 
 ### Check for updates automatically
 
@@ -200,7 +201,7 @@ The app opens on Live with the **LED simulator**, so nothing reaches a real stag
 | Drag and drop | Drag one program file (`.json`) or spreadsheet (`.csv`) from a folder onto the window to import it. It opens in the usual review, and nothing is saved until you confirm. A drop is refused while a service is running or the controls are locked. |
 | Open with | Right-click a program file, choose **Open with**, then Church Service Timer. |
 | Printing | **Print** opens the Windows print window. |
-| It stays awake | While a service runs, or screens are shared, the PC does not go to sleep. Whether its monitor stays on follows **Keep screen awake**: by default, while a service is running, so it may turn off when nothing is running. See [Keep screen awake](#19-make-the-workspace-yours). If the PC does sleep, for example when the lid is closed, the timer is still right when it wakes. |
+| It stays awake | While a service runs, or screens are shared, the PC does not go to sleep. Whether its monitor stays on follows **Keep screen awake**: by default, while a service is running, so it may turn off when nothing is running. See [Keep screen awake](#20-make-the-workspace-yours). If the PC does sleep, for example when the lid is closed, the timer is still right when it wakes. |
 | Closing the window | During a service the app asks **Close during the service?** Closing stops the timer on stage screens and the LED sign, and stops warnings. The service is saved, and opening the app again carries on from the clock. |
 | Second screen | A projector or monitor plugged into the PC can show the stage full screen, with no network or pairing. See [Second screen and full screen](#09-second-screen-and-full-screen). |
 | LED sign Wi-Fi | Join the sign's Wi-Fi in Windows' own Wi-Fi settings; the app does not switch networks for you. The PC can be on a network cable and the sign's Wi-Fi at the same time. |
@@ -287,7 +288,7 @@ Allow about 15 minutes. Use the simulator so no practice cue reaches a real stag
 
 Then try the full workflow yourself. A step that says "tap" is a click on a PC.
 
-1. Install the app; see [Get started on Android](#02-get-started-on-android) or [Get started on Windows](#03-get-started-on-windows). Check **Settings › About** for its version. This guide describes 0.39.0.
+1. Install the app; see [Get started on Android](#02-get-started-on-android) or [Get started on Windows](#03-get-started-on-windows). Check **Settings › About** for its version. This guide describes 0.40.0.
 2. Tap the display chip at the top of Live and choose **Simulator**. The chip then reads **LED simulator**, or **Stage simulator** if you have chosen to simulate a stage screen.
 3. On Live choose **Start service**, then load **Quick rehearsal** (a Pinned or Recent program card on Live loads straight away). In a wide window on a PC, click the program under **Choose a program**, then **Start service**. Loading a program enters **Ready**; it does not start the countdown. On a PC, Ready shows your layout's own timer with the first segment's full time, not counting.
 4. Review the first and next segment. While Ready, choose **Service mode**: **Live timing · 1×** or a **Fast rehearsal** speed. A program's Service/Rehearsal grouping is not its speed setting. **Change** swaps in another program without leaving Ready.
@@ -345,7 +346,7 @@ Example practice plan:
 - **Programs you already had** moved to the clock once, when you updated to 0.39.0, if they still had the plain Hallelujah that came with the app. An end screen you changed in any way, its words or its look, was kept, and so was the end screen of a service that was running.
 - Choosing **End screen** again while the editor is open brings back the text you had. If you choose the plain Hallelujah again, it is kept.
 - Program details, Programs on a PC and the import review say **No end screen** and **Shows the clock when the service ends** for such a program.
-- What Live shows and says when such a service ends is in [Finish and hand over cleanly](#17-finish-and-hand-over-cleanly).
+- What Live shows and says when such a service ends is in [Finish and hand over cleanly](#18-finish-and-hand-over-cleanly).
 
 Open a row in Programs for **Program details**, with **Load into Live** and **Edit program** up front. Its **⋮** menu holds **Check this service**, Duplicate, Export JSON, Export CSV, **Print order of service**, **Send to paired phone** (while one is connected), **Version history** and **Delete program**, which asks for confirmation. A duplicate is useful for a special service without overwriting a familiar plan.
 
@@ -662,7 +663,7 @@ Supported native countdowns run up to **59:59**. The sign runs an accepted count
 
 **On a PC.** The PC can stay on a network cable while it joins the sign's Wi-Fi, so web screens and the sign can run together. The Tinos font is drawn slightly differently on Windows, most visibly at Short 7 px; check a Tinos cue on the real sign after moving from a phone to a PC.
 
-An uploaded countdown can continue if Wi-Fi is lost. A static pause frame or cue may instead remain visible until it is replaced. Do not infer that the sign is current just because it is still lit. Read [connection recovery](#20-connection-recovery-and-troubleshooting) before using automatic recovery during a service.
+An uploaded countdown can continue if Wi-Fi is lost. A static pause frame or cue may instead remain visible until it is replaced. Do not infer that the sign is current just because it is still lit. Read [connection recovery](#21-connection-recovery-and-troubleshooting) before using automatic recovery during a service.
 
 ## 08 — Pair a phone or tablet
 
@@ -889,7 +890,7 @@ Full screen shows what its group shows, chosen on the Screens page: **Timer only
 | PC | It is one screen with the second screen, **This computer**, so it uses that group's choice. **Settings › Screens & devices › Second screen** says which group. |
 | Phone or tablet | **Settings › Screens & devices › Full screen on this phone** says which group this phone is in, with a **Screens** button. Which screen is in which group stays on each device and is not part of a backup. |
 
-**Slides show in full screen too.** When this device's group is set to show Slides and a slide is up, full screen shows it in place of the countdown. **Clear slide** gives the countdown back. See [Show words with Slides](#15-show-words-with-slides).
+**Slides show in full screen too.** When this device's group is set to show Slides and a slide is up, full screen shows it in place of the countdown. **Clear slide** gives back what the screens showed before, the countdown unless you chose another Standby. See [Show words with Slides](#15-show-words-with-slides).
 
 A device that has joined another device's service as a stage screen already has its own full-screen stage display, so it is not offered this one. Full screen cannot be opened from the mini timer.
 
@@ -1110,7 +1111,7 @@ The line of keys along the bottom of Mission control and Keys, and along the bot
 
 ### Saved looks
 
-**Save this look** keeps the layout, theme, finish, spacing, contrast and key labels together under a name, such as "Sunday morning", so you can go back to it in one step. Up to 8 are kept, and they are included in backups. **Reset to default** returns to Mission control with Midnight Lime and the Flat finish.
+**Save this look** keeps the layout, theme, finish, spacing, contrast and key labels together under a name, such as "Sunday morning", so you can go back to it in one step. Up to 8 are kept, and they are included in backups. **Reset to default** returns to Mission control with Midnight Lime and the Cashmere finish, as a new install has it.
 
 ### The mini timer (Windows)
 
@@ -1138,9 +1139,9 @@ Test the mini timer with your slides program on your PC before relying on it in 
 
 - **Screens** fills the window: the groups sit in as many columns as fit, and the scenes and the list of screens use the full width. See [Choose what every screen shows](#06-choose-the-right-display).
 - **Programs** lists your programs on the left, with **New program** under the list, the chosen program's segments as a table in the middle, and a summary with **Load into Live** on the right. See [Build a reusable program](#05-build-a-reusable-program).
-- **Slides** has three columns: the Library on the left, the slides of the chosen item in the middle, and **On the screens now** on the right, with the buttons and the look. See [Show words with Slides](#15-show-words-with-slides).
-- **Reports** lists saved services down the left and opens the chosen one beside them. See [Read, export and print reports](#18-read-export-and-print-reports).
-- **Settings** runs across a wide window, in three columns when there is room, instead of stopping at 1200 pixels. **Screens & devices** fills its panes the same way, and most pages put a preview or a summary beside the settings. See [Make the workspace yours](#19-make-the-workspace-yours).
+- **Slides** has three columns: the Library on the left, **Today's plan** and the slides of the chosen item in the middle, and **On the screens now** on the right, with the buttons and the strip of Screens, Background, Look and Standby. See [Show words with Slides](#15-show-words-with-slides) and [Plan the service and keep the Library](#16-plan-the-service-and-keep-the-library).
+- **Reports** lists saved services down the left and opens the chosen one beside them. See [Read, export and print reports](#19-read-export-and-print-reports).
+- **Settings** runs across a wide window, in three columns when there is room, instead of stopping at 1200 pixels. **Screens & devices** fills its panes the same way, and most pages put a preview or a summary beside the settings. See [Make the workspace yours](#20-make-the-workspace-yours).
 - Quick timer, Print, Export, Version history, Segment library, Recover time and Edit upcoming open as dialogs in the middle of the window, not as sheets across the bottom.
 
 ## 12 — Keyboard, clicker and Commands
@@ -1180,10 +1181,32 @@ On a PC the whole service can be run from the keyboard. Two rules hold for every
 - <kbd>Ctrl</kbd> <kbd>K</kbd> and <kbd>?</kbd> work on any tab, but not under a dialog. <kbd>Ctrl</kbd> <kbd>K</kbd> and <kbd>Ctrl</kbd> <kbd>M</kbd> also work when a text box had the keyboard.
 - **Ctrl keys keep working.** In earlier versions Ctrl+K could work once and then only now and then. A key pressed again after a pause now always counts, and the app checks which keys are held whenever the window changes, for example after the mini timer had the keyboard.
 - <kbd>Ctrl</kbd> <kbd>M</kbd> works on every page, with or without a service. <kbd>F11</kbd> works whenever a service is running. In full screen, the timer and stage keys work as they do on Live, and <kbd>Esc</kbd> puts the control tray away first if it is showing. Full screen also has gestures and a tray for a mouse or a touch screen; see [Second screen and full screen](#09-second-screen-and-full-screen).
-- **On the Slides page the same keys mean something else.** <kbd>→</kbd>, <kbd>Space</kbd> or <kbd>Page Down</kbd> is the next slide, <kbd>←</kbd> or <kbd>Page Up</kbd> the one before, <kbd>Esc</kbd> clears the slide and <kbd>B</kbd> turns the screens black. They act at once and ask nothing, because they never touch the timer. On Live, those keys keep their Live meanings. See [Show words with Slides](#15-show-words-with-slides).
+- **On the Slides page the same keys mean something else.** <kbd>→</kbd>, <kbd>Space</kbd> or <kbd>Page Down</kbd> is the next slide, <kbd>←</kbd> or <kbd>Page Up</kbd> the one before, <kbd>Esc</kbd> clears the slide and <kbd>B</kbd> turns the screens black. <kbd>P</kbd> is Panic, <kbd>Backspace</kbd> is Go back and <kbd>N</kbd> shows the next item in Today's plan. They act at once and ask nothing, because they never touch the timer. On Live, those keys keep their Live meanings. They are listed in the next section, and described in [Show words with Slides](#15-show-words-with-slides) and [Plan the service and keep the Library](#16-plan-the-service-and-keep-the-library).
 - <kbd>Space</kbd>, <kbd>B</kbd>, <kbd>Page Down</kbd> and <kbd>→</kbd> follow the **Clicker and foot pedal** switch; see below.
 - **No key does anything while you are typing in a field.** A question mark typed into a field is still a question mark.
 - The <kbd>+</kbd> key works without Shift, and the number pad's keys work too.
+
+### Keys on the Slides page
+
+These work only on the Slides page, and only while no box has the keyboard and no window is open. Like every key, they do nothing while the controls are locked.
+
+| Keys | What it does |
+| --- | --- |
+| <kbd>→</kbd>, <kbd>Space</kbd> or <kbd>Page Down</kbd> | Next slide. After the last slide of a Bible passage, the next verse. |
+| <kbd>←</kbd> or <kbd>Page Up</kbd> | The slide before. |
+| <kbd>Esc</kbd> | Closes the open Background, Look or Standby section first. Otherwise it clears the slide, and the screens show your Standby choice. |
+| <kbd>B</kbd> | Black. Press it again to bring the slide back. |
+| <kbd>P</kbd> | Panic: a safe screen on every screen. Press and hold the Panic button, or right-click it, to choose what it shows. |
+| <kbd>Backspace</kbd> | Go back: the screens return to what they showed before the last change. |
+| <kbd>N</kbd> | Next in plan: the next item of Today's plan that has not been shown. |
+| <kbd>/</kbd> or <kbd>Ctrl</kbd> <kbd>F</kbd> | Go to the search box. In the box, <kbd>Enter</kbd> shows a passage, and <kbd>Ctrl</kbd> <kbd>Enter</kbd> adds it to Today's plan without showing it. |
+| <kbd>↑</kbd>, <kbd>↓</kbd>, <kbd>Home</kbd>, <kbd>End</kbd> | Move a ring through the Library. <kbd>Enter</kbd> chooses the row. |
+| <kbd>F2</kbd> | Edit the row with the ring. |
+| <kbd>Delete</kbd> | Delete the ticked rows, or the row with the ring. It asks first, and has Undo. |
+| <kbd>Ctrl</kbd> <kbd>A</kbd> | Tick every row shown in the Library. |
+| <kbd>Ctrl</kbd> <kbd>Z</kbd> | Undo the last change to the Library. On Live, Ctrl Z still undoes a segment change. |
+
+<kbd>Ctrl</kbd> <kbd>K</kbd>, <kbd>Ctrl</kbd> <kbd>M</kbd>, <kbd>F11</kbd> and <kbd>?</kbd> work on the Slides page as everywhere else. **Panic**, **Go back** and **Next in plan** are in Commands too.
 
 ### The shortcuts list
 
@@ -1199,7 +1222,7 @@ Press <kbd>Ctrl</kbd> <kbd>K</kbd>, or choose **Commands** in the **⋮** menu o
 2. Use the arrow keys to move, and press <kbd>Enter</kbd> to choose.
 3. <kbd>Esc</kbd> closes the list.
 
-What is most likely needed is suggested first, such as **Recover time** when the service is running behind. Each command shows its key. **Go to Slides** and **Screens** are in the list, so is **Search the Bible**, and so is **Clear slide** while a slide is on the screens. A command is listed only while its button would work, and anything that changes the timer still asks you to confirm, exactly as its button does.
+What is most likely needed is suggested first, such as **Recover time** when the service is running behind. Each command shows its key. **Go to Slides** and **Screens** are in the list, so is **Search the Bible**, and so is **Clear slide** while a slide is on the screens. On the Slides page it also lists **Panic**, **Go back**, **Next in plan**, **Undo the last Library change**, **Export the Slides library** and **Import a Slides library file**. A command is listed only while its button would work, and anything that changes the timer still asks you to confirm, exactly as its button does.
 
 ![Commands on a PC: a search box, Recover time suggested first because the service is behind, then timer commands with their keys](assets/images/commands.png)
 
@@ -1467,7 +1490,7 @@ The **Send message** tile in Stage & display no longer insists on text that fits
 
 ## 15 — Show words with Slides
 
-**Slides puts song words, Bible verses and announcements on the screens.** You keep them in a **Library**. In the service, you click or tap one slide at a time. Slides needs app **0.38.0** or later on the phone or PC that runs the service. This lesson describes 0.39.0, which made the Slides page tidier and added Bible search.
+**Slides puts song words, Bible verses and announcements on the screens.** You keep them in a **Library**. In the service, you click or tap to show one slide at a time. Slides needs app **0.38.0** or later on the phone or PC that runs the service. This lesson describes 0.40.0. The next lesson, [Plan the service and keep the Library](#16-plan-the-service-and-keep-the-library), covers Today's plan and looking after a big Library.
 
 ### What Slides is for, and where it is
 
@@ -1481,105 +1504,22 @@ Use Slides when the people in the room should read something: a song, a Bible re
 
 ![Live in Mission control on a PC: the Slides icon in the top bar, and Slides in the side rail](assets/images/slides-live-button-pc.png)
 
-On a PC the page has three columns. On the left is the **Library**. In the middle are the **Ready** tray and the slides of the song you chose. On the right is **On the screens now**, with the buttons and three rows: **Screens**, **Background** and **Look**.
+### A first walk-through
 
-![The Slides page on a PC: Library with its tabs on the left, four slides of Amazing Grace in the middle, and On the screens now on the right, with Previous, Next, Clear and Black, then the Screens, Background and Look rows](assets/images/slides-page.png)
+On a PC the page has three columns. On the left is the **Library**, with a search box. In the middle are **Today's plan** and the slides of the song or passage you chose. On the right is **On the screens now**.
 
-On a phone it is one column: a search field, a small preview, the song, its slides, and a bar along the bottom with **Previous**, **Next**, **Clear** and **Black**. The Screens, Background and Look rows are under the preview.
+![The Slides page on a PC: the Library on the left, an empty Today's plan and the four slides of Amazing Grace in the middle, and On the screens now on the right, with the LIVE label, Previous, Next, Clear, Black, Panic and Go back, and the strip of Screens, Background, Look and Standby](assets/images/slides-page.png)
 
-![The Slides page on a phone: the preview, the song picker, two slides and the bar with Next, Clear and Black along the bottom](assets/images/slides-page-phone.png)
+On a phone it is one column: a search box, a card with **On the screens now**, then Today's plan and the slides. The buttons are in a bar along the bottom.
 
-### The Library
+![The Slides page on a phone: the search box, the Enter switch, On the screens now with the LIVE label and the picture, and along the bottom Previous, Next, Clear, Black, Go back and Panic](assets/images/slides-page-phone.png)
 
-The Library keeps every song, set of Bible verses and announcement you save. It is the same for every service. The one you used last is at the top. The Library holds up to 300 items.
+Try it with one song.
 
-**Tabs.** Along the top of the list are **Songs**, **Bible verses**, **Announcements** and **All**. **All** is chosen to begin with, so nothing you have is hidden. On a phone, or with large text, the tabs scroll sideways rather than cut a name. Each tab says what to do when it is empty, and the tab you chose is remembered on this device.
-
-- **The search box** finds a title, or any words inside an item, and also searches the Bible; see below. Search looks through everything, whichever tab is open.
-- The **⋮** beside each item has **Edit** and **Delete…**. Delete asks first. It cannot be undone.
-- Along the bottom of the Library is one small row of buttons: **+ Song**, **+ Bible verses** and **+ Announcement**.
-
-### Add a song
-
-1. Choose **+ Song**.
-2. Type the **Song title**. **Written by** is optional and shows only in the list.
-3. Fill in **Words**. Type them, paste them, or choose **Open a text file** and pick a file of words.
-4. Look at **The slides this makes**. It shows each slide as you type.
-5. Choose **Save song**.
-
-![Add a song: a title, the words with Verse 1 and Verse 2 headings, Lines on a slide, Open a text file, and the slides this makes](assets/images/slides-add-song.png)
-
-**Two rules shape the slides.**
-
-| Rule | What it does |
-| --- | --- |
-| A blank line | Starts a new slide. |
-| A line such as **Verse 1**, **Chorus**, **Bridge**, **Refrain**, **Pre-chorus**, **Intro**, **Outro**, **Tag** or **Ending** | Names the slide. The name is **not shown** on the screens. It shows in the app, on the small slide. |
-
-A block with no such line is called **Slide 3**, **Slide 4** and so on. A name line in the middle of a block starts a new slide.
-
-**Repeat marks show as written.** Words pasted from a website or a chat often mark italics with underscores, such as `_(x2)_`. The slide now shows **(x2)**, on the slide cards, the preview and every screen, even a screen running an older version. The same goes for `*stars*` and `**double stars**` round words. The words you saved are unchanged.
-
-**The slide cards line up.** In the Slides page and in the song, Bible verses and announcement editors, the cards in a row are all the same height, whatever the length of each slide. The slide name and the **On screens** badge no longer crowd each other, and the slide number sits at the right edge of every card.
-
-**Lines on a slide** has three choices. **As typed** keeps each block whole. **2** or **4** cuts each block into slides of that many lines. Use 2 or 4 for a small room or a big font.
-
-### Add Bible verses
-
-1. Choose **+ Bible verses**. **Find in the KJV** is chosen to begin with.
-2. Type a **Reference** and choose **Find**. Examples: `John 3:16`, `John 3:16-18`, `Psalm 23`, `1 Cor 13:4-7`. Common short names work, and the app is forgiving; see below.
-3. Look at the slides it makes, then choose **Save verses**.
-
-The **King James Version** comes with the app, so no internet is needed. Each slide has a few verses, as large as fit. The reference shows under them in gold, for example **John 3:16-17 · KJV**.
-
-![A Bible verse slide: John 3:16 and 17 in large white words with small gold verse numbers, and John 3:16-17 · KJV in gold under them](assets/images/slides-bible-verse.png)
-
-**Type it the way you would say it.** A misspelt book is put right (Jhon 3 16, Genisis 1:1, Isiah 53:5, Phillipians 4:13, Revelations 22:21, Psalms 23), and the line under the box says what was understood, such as "Showing John 3:16". Words work too: **John chapter three verse sixteen**, **first corinthians chapter thirteen verses four to seven**, **psalm one hundred and nineteen**, **romans eight twenty-eight**, **John 3 16 to 18** and **John 3:16 through 18**. Also accepted are **john3v9**, **John 3 vs 9**, **I Kings 3:9**, **1st Corinthians 13:4**, **First John 4:8**, a translation after the reference (**John 3:16 KJV**, **(KJV)**; the verses shown are always the King James Version), long dashes in a range, and spare spaces or full stops. A name that already worked works as before; **Is** and **Isa** now mean Isaiah.
-
-**When a short name could be several books,** nothing is guessed. **Did you mean:** shows each one as a button, and one tap finds it. **Jo 3:1** could be Job, Joel, John, Jonah or Joshua.
-
-![Add Bible verses on a phone: Jo 3:16 typed, with Did you mean: Joshua, Job, Joel, Jonah and John as buttons](assets/images/slides-bible-did-you-mean.png)
-
-If the chapter or verse does not exist, the app says how many there are. For example: "John 3 has 36 verses, so there is no verse 99."
-
-**Another translation, such as the NLT.** These are under copyright, so they do not come with the app. Choose **Paste your own**. Type the **Reference** (for example `Romans 8:28`), the **Translation** if you like (NIV, NLT, ESV and so on) and the **Verse text**. Paste only text your church may show. A blank line starts a new slide, and long text is split by length. The reference and the translation show under the words.
-
-### Search the Bible, and the Ready tray
-
-The box at the top of the **Library** searches your songs and the whole King James Bible as you type. Nothing is downloaded and no internet is needed.
-
-- **A reference:** `John 3:16`, `john 3 16`, `1cor13 4-7`, `psalm 23`, `John 3:16-4:2`.
-- **Any words from a verse, in any order:** `shadow valley death` finds Psalm 23:4. Quote a phrase to find just that wording. Spelling slips and modern words still find the old wording: `he who believes` finds "he that believeth", and `you` finds "thee" and "ye".
-- **The start of a book** shows the books (`jo` offers Job, Joel, John, Jonah and Joshua). Type a book first to stay in it (`rom faith`), or a name such as `the Lord's Prayer` or `the Beatitudes`.
-- Matched words are marked in each result.
-
-![The Slides page with a search done: the Ready tray holds Psalm 23:1-3 and John 3:16-17, each with Send, + next verse, Whole chapter and Save to Library, and the slide is on the screens](assets/images/slides-ready-tray.png)
-
-**Ready** is a short list on the Slides page for passages you have found.
-
-| To do this | Do this |
-| --- | --- |
-| Put a passage in Ready | Press **Enter**, or tap a result. |
-| Show it on the screens | Press **Send** in Ready. It goes out like a slide from the Library, with the same background and Dim, to the same screens, and **Clear slide** works as usual. |
-| Show it at once | Press **Ctrl+Enter**, tap a result a second time, or use the play button on a result. |
-| Take in more | **+ next verse** or **Whole chapter**. |
-| Keep it | **Save to Library** keeps it as Bible verses. |
-
-Ready is kept while the app is open and starts empty after a restart.
-
-**Keys.** **/** or **Ctrl+F** goes to the box from anywhere on the Slides page. **Up** and **Down** move between results, and **Esc** clears the box. **Search the Bible** is also in Commands (**Ctrl+K**). On a phone, the search field at the top of Slides opens a full-height list of results.
-
-### Add an announcement
-
-Choose **+ Announcement**. Fill in a **Title** and the **Words**. **Date, time or place** is optional. The title shows large in gold, the words under it, and the date line smaller at the bottom.
-
-![An announcement slide: Harvest lunch large in gold, the words under it, and a date, time and place line](assets/images/slides-announcement.png)
-
-### Show slides in a service
-
-1. Choose a song in the Library. Its slides appear.
+1. Choose a song in the Library. Its slides appear in the middle.
 2. **Click or tap a slide.** It goes to the screens at once.
-3. Move on with the buttons or the keys.
+3. Press **Next** for the slide after it.
+4. When the song ends, press **Clear**. The screens go back to what they show between slides.
 
 Two marks tell you where you are:
 
@@ -1588,55 +1528,201 @@ Two marks tell you where you are:
 | A **red ring**, and **On screens** | This slide is on the screens now. |
 | A **dashed line** | This slide is next. |
 
-**On the screens now** has four buttons in one row, all the same size, with **Next** the widest. On a computer each shows its key, and the row stays in one row on a small phone with large text. On a phone they are along the bottom. The line under the preview stays on one line and says, for example, **Amazing Grace · Verse 2 · 2 of 4**.
+### On the screens now
+
+This is the part you watch during the service. From the top down:
+
+- **LIVE, STANDBY or BLACK.** The label says what the screens show. **LIVE** means a slide is up, and the picture has an outline. **STANDBY** means no slide: you cleared it, or nothing is up yet. **BLACK** means the screens are black. The word is always there, so you do not need to tell colours apart.
+- **A button with the screens' name,** such as **Church Auditorium**. It shows which screens show slides and opens the choice (see "Screens: choose where slides go" below).
+- **The picture,** with a **bar of marks** under it. There is one mark for each slide of the song or passage. The slide on the screens is lit. Click or tap a mark to go to that slide.
+- **One line of words,** for example **Amazing Grace · Verse 2** and **2 of 4**. It never wraps.
+- **The Next box.** A small picture of the slide that **Next** will show, with its name. With nothing up, it shows what Next would start. It says so when nothing comes after this.
+- **Next,** the big button, with **Previous** beside it.
+- **One strip of four: Clear, Black, Panic and Go back.** The one that is in force stays lit.
+- **One strip of four settings: Screens, Background, Look and Standby.** Each shows what it is set to. Tap one to open it under the strip. Only one is open at a time. Tap it again, or press **Esc**, to close it.
+
+On a 1366 × 768 laptop the whole page fits with nothing to scroll while a service runs.
 
 | Button | Key on a PC | What it does |
 | --- | --- | --- |
 | **Previous** | Left arrow, or Page Up | Goes back one slide. |
 | **Next** | Right arrow, Space or Page Down | Goes to the next slide. |
-| **Clear slide** (**Clear** on a phone) | Esc | Takes the slide off. Every screen goes back to what it showed before. |
+| **Clear** | Esc | Takes the slide off. The screens show your Standby choice. |
 | **Black** | B | Turns the screens black. Press it again to bring the slide back. |
+| **Panic** | P | Puts a safe screen on every screen at once. |
+| **Go back** | Backspace | Puts the screens back as they were before the last change. |
 
-**The keys work on the Slides page only.** On Live, **Space** and the **arrow** keys keep their Live meanings: Space pauses (after it asks), and the arrow moves to the next segment. A key never changes a slide on Live, and never touches the timer on the Slides page. No key works while you type in a box.
+**The keys work on the Slides page only.** On Live, **Space** and the **arrow** keys keep their Live meanings: Space pauses (after it asks), and the arrow moves to the next segment. A key never changes a slide on Live, and never touches the timer on the Slides page. No key works while you type in a box. All the Slides keys are listed in [Keyboard, clicker and Commands](#12-keyboard-clicker-and-commands).
 
 **Clear slide is also on Live,** next to the line "On the screens: Amazing Grace · Verse 4". In Commands (Ctrl+K), it appears whenever a slide is showing. **Go to Slides** is there too.
+
+### Show a song
+
+1. Choose the song in the Library. You can also type a few words of its title or its words in the search box and choose it from the list.
+2. Click or tap the first slide.
+3. Press **Next** at each verse and chorus. **Next** stops at the last slide of a song. It never jumps to another song by itself.
+4. Press **Clear** when the song is over.
+
+Each row in the Library shows when the song was last on the screens, such as "used 16 Nov".
+
+### Type a song in sections
+
+Type each part of a song once. A chorus that is sung after every verse is typed one time and played again.
+
+1. Choose **+ Song**.
+2. Type the **Song title**. **Written by** is optional and shows only in the list.
+3. Type or paste the words. **Paste the whole song into the first box.** The app splits it into sections by itself, at its blank lines and at headings such as **Verse 1**, **Chorus** or **[Bridge]**. A part that repeats one already there is played again, not typed twice. **Split into sections** does the same for words already in a box. **Open a text file** takes the words from a file.
+4. Look at **The slides this makes**. It shows each slide as you type.
+5. Under **Order of play**, take a section out with its **×**, or add one to the end to play it again, such as the chorus after each verse. **Play in the order above** empties the list so the song plays as typed.
+6. Choose **Save song**. It is at the top of the page, however long the song.
+
+![Add a song: the title, Written by, and Verse 1, Verse 2 and Verse 3 each typed once in its own box, with the three slides this makes beside them](assets/images/slides-add-song.png)
+
+![Add a song in sections: Chorus and Verse 2 with their words, Order of play as Verse 1, Chorus, Verse 2 and Chorus, Most lines on a slide, and the slides this makes](assets/images/slides-song-sections.png)
+
+The name of a section, such as Chorus, is **not shown** on the screens. It shows in the app, on the small slide. A blank line inside a section still starts a new slide.
+
+**Most lines on a slide** has four choices. **As typed** keeps each section whole. **2**, **3** or **4** shares a long section evenly: six lines at most four to a slide become three and three. Use a smaller number for a small room or a big font. Songs you already had show the same slides as before until you change their sections.
+
+**Repeat marks show as written.** Words pasted from a website or a chat often mark italics with underscores, such as `_(x2)_`. The slide shows **(x2)**, on the slide cards, the preview and every screen. The same goes for `*stars*` and `**double stars**` round words. The words you saved are unchanged.
+
+**A title that is already there is caught.** If you save a song or announcement with a title the Library already has, the app asks: **Open the one there** or **Save anyway**.
+
+**Editing during the service is safe.** The screens do not change while you type. When you choose **Save**, the slide on the screens changes in place and stays on the same section if the song still has it.
+
+![An example of the slides a song makes: Aurora, one of the twelve drawn backgrounds](assets/images/slides-aurora.png)
+
+### Show a passage fast
+
+The box at the top of the **Library** searches your songs and the whole King James Bible as you type. Nothing is downloaded and no internet is needed.
+
+1. Type a reference, such as `John 3:16`.
+2. Press **Enter**. The passage goes to the screens at once. You can also tap the result.
+
+That works because the switch **Enter sends to the screens** under the box is on, as it is to begin with. The small **i** beside it explains what the keys do. The switch is kept on this phone or PC only, not in backups.
+
+![Slides after typing John 3:16 and pressing Enter: the passage is on the screens, John 3:16 is under Recent with an x, and Add to plan is beside its title](assets/images/slides-passage-shown.png)
+
+A passage shown this way is not put in Today's plan. Its slides appear in the middle column, and **Add to plan** beside its title puts it in the plan if you want it there. To add a passage to the plan without showing it, press **Ctrl+Enter**, or use the small button on the result. With the switch off, **Enter** or a tap adds the passage to the plan, and **Ctrl+Enter** or the play button on the result sends it.
+
+**What you can type.**
+
+- **A reference:** `John 3:16`, `john 3 16`, `1cor13 4-7`, `psalm 23`, `John 3:16-4:2`.
+- **Any words from a verse, in any order:** `shadow valley death` finds Psalm 23:4. Quote a phrase to find just that wording. Spelling slips and modern words still find the old wording: `he who believes` finds "he that believeth", and `you` finds "thee" and "ye".
+- **The start of a book** shows the books (`jo` offers Job, Joel, John, Jonah and Joshua). Type a book first to stay in it (`rom faith`), or a name such as `the Lord's Prayer` or `the Beatitudes`.
+- **Just a verse number.** After you show John 3:16-18, typing `18`, `18-20` or `4:2` means the same book, and the same chapter if you leave it out. The box says **Showing John 3:18**. A number that is not a verse of that chapter, such as the hymn number `250`, is searched as before.
+- **Words, spoken forms and slips** work too: **John chapter three verse sixteen**, **first corinthians chapter thirteen verses four to seven**, **Jhon 3 16**, **Isiah 53:5**. The line under the box says what was understood.
+
+If the chapter or verse does not exist, the app says how many there are. For example: "John 3 has 36 verses, so there is no verse 99."
+
+**Recent passages.** The last ten passages you showed are small buttons under the box, newest first. Tap one to show it again. The **x** on a button takes just that one off. **Clear** on the **RECENT** line empties them all, and the message that follows has **Undo**. Clearing also makes the app forget the last passage, so the hint about typing just a verse number goes. Recent passages are forgotten when the app closes.
+
+**Keys.** **/** or **Ctrl+F** goes to the box from anywhere on the Slides page. **Up** and **Down** move between results, and **Esc** clears the box. **Search the Bible** is also in Commands (**Ctrl+K**). On a phone, the search box at the top of Slides opens a full-height list of results.
+
+**Verses per slide.** Open **Look** and choose how many verses a slide holds.
+
+| Choice | What it does |
+| --- | --- |
+| **Fill the screen** | As many whole verses as read well, but never past the passage you asked for. This is the default. |
+| **One verse**, **Two** or **Three** | That many verses on each slide. The last slide takes what is left. |
+
+![A Bible slide on a stage screen with four verses: the verses carry small gold numbers, Matthew 6:9-13 · KJV is at the bottom left and verses 9-12 at the bottom right](assets/images/slides-verses-fill.png)
+
+Each verse starts with a small raised number. One very long verse is split at its punctuation, and the line says "1 of 3". Changing the choice while a passage is up keeps the slide with the verse that was showing. The choice applies to King James passages. Pasted text keeps its own slides. It travels in backups with the rest of the look.
+
+**Another translation, such as the NLT.** These are under copyright, so they do not come with the app. On the **Bible verses** tab of the Library, choose **Paste from another translation**. Type the **Reference** (for example `Romans 8:28`), the **Translation** if you like (NIV, NLT, ESV and so on) and the **Verse text**. Paste only text your church may show. A blank line starts a new slide, and long text is split by length. The reference and the translation show under the words.
+
+### Carry on past a passage
+
+A preacher often reads on past the verses you prepared. **Next** follows.
+
+After the last slide of the passage, **Next** goes on **one verse at a time**, through the rest of the chapter and into the next chapter and book. **Previous** goes back the same way before the first slide. The slide cards still jump to any slide of the passage.
+
+![The Slides page after Next went past Psalm 23:1-3: the picture shows verse 4, and the line under it says Psalm 23:1-3 · verse 4 with a Beyond the passage tag](assets/images/slides-passage-beyond.png)
+
+**The footer on the screens always says two things.** At the bottom left is the passage you asked for, such as **Zechariah 1:9-10 · KJV**. At the bottom right is what is showing now, such as **verse 11**. When the verse is in another chapter or book, the right side says so, for example **Malachi 1:1**.
+
+![A stage screen showing Zechariah 1:11 after the passage Zechariah 1:9-10: the footer has Zechariah 1:9-10 · KJV at the left and verse 11 at the right](assets/images/slides-verses-beyond-stage.png)
+
+**On your page,** a small gold **Beyond the passage** tag shows while a verse past the passage is up. The Next box says **After the passage you asked for**. The tag is for you. The room only sees the footer.
+
+### Add an announcement
+
+Choose **+ Announcement**. Fill in a **Title** and the **Words**. **Date, time or place** is optional. The title shows large in gold, the words under it, and the date line smaller at the bottom.
+
+![An announcement slide: Harvest lunch large in gold, the words under it, and a date, time and place line](assets/images/slides-announcement.png)
+
+An announcement can have **Show from** and **Until** days. See [Plan the service and keep the Library](#16-plan-the-service-and-keep-the-library).
+
+### Panic, standby and Go back
+
+**Standby** is what the screens show after you press **Clear**. Open **Standby** in the strip of four and choose one.
+
+| Choice | What the screens show |
+| --- | --- |
+| **Logo** | Your church logo from Church profile. It is greyed out, with a note saying where to add one, until the church has a logo. |
+| **Welcome** | "Welcome to" and your church's name. |
+| **Clock** | The time of day. |
+| **Countdown** | The timer, as the screens showed it before. This is the choice until you pick another. |
+| **Sermon title** | One line you type for this Sunday. It is not saved, so the next start is without one. |
+
+A standby uses the same background as your slides. **Black** stays black. The LED sign is never touched. Screens set to **Slides and timer** keep their timer. **Show it on the screens now** tries the choice.
+
+**Panic (P).** Press **P**, or the **Panic** button, to put a safe screen on every screen at once, whatever was there: a slide, Black or a standby. By default it shows your logo if you have one, then the sermon title if you typed one, then Welcome. It is also in Commands. It does nothing while you are typing in a box.
+
+**Choose what Panic shows.** Press and hold the **Panic** button for about half a second, or right-click it. **Panic shows** opens and the screens do not change. On a phone, hold **Panic** in the bar along the bottom. The choices are **Automatic** (as above), **Logo**, **Sermon title**, **Welcome**, **Clock** and **Black**. The same choice is in the **Standby** section under **Panic (P) shows**. A short press still shows the panic screen at once.
+
+![Panic shows opened under the strip: Automatic, Logo, Sermon title, Welcome, Clock and Black, with Sermon title chosen and a note that it cannot show yet because no sermon title is typed](assets/images/slides-panic-chooser.png)
+
+If your choice cannot be shown, such as Logo with no logo, Panic shows what Automatic would, and the note says so. Panic never puts up an empty screen.
+
+![The Standby section open: Logo, Welcome, Clock, Countdown and Sermon title, a Sermon title box, and Panic (P) shows](assets/images/slides-standby-row.png)
+
+**Go back (Backspace).** It puts the screens back as they were before the last change: a slide, a step, Clear, Black or Panic. The last 30 changes are kept. If a song has been deleted since, Go back passes over it. Go back is greyed out when there is nothing to go back to.
+
+Paired screens and web screens show the standby too. A paired screen on an older version keeps showing its countdown after Clear.
 
 ### Screens: choose where slides go
 
 Slides go to every screen in a group that is set to show **Slides** (or **Slides and timer**) on the Screens page. See [Choose what every screen shows](#06-choose-the-right-display).
 
-On the Slides page, the **Screens** row says which groups show slides, for example **Church Auditorium · Stage**. Open it for an **Open Screens** button, which takes you to the page to change them. It replaces the old Second screen, Web screens and Stage screens choices.
+In the strip of four, **Screens** says which groups show slides, for example **Church Auditorium · Stage**. Open it for an **Open Screens** button, which takes you to the page to change them. The button with the screens' name at the top of **On the screens now** opens the same place.
 
-- **If no group shows slides,** the row says **No screens are showing slides**. **Show slides in Church Auditorium** fixes it in one tap, under the row and under what is on the screens.
-- **After the update,** screens that were ticked under the old **Send to** are in a group set to Slides.
-- **Passages sent from Ready** go to the same screens as slides from the Library.
+- **If no group shows slides,** the strip says **No screens are showing slides**. **Show slides in Church Auditorium** fixes it in one tap.
+- **Passages from the search box** go to the same screens as slides from the Library.
 
 **What the LED sign shows.** Nothing changes. **The LED sign never shows slides.**
 
-**Clear slide gives back what each screen showed before:** the countdown, the clock, a cue or the end screen. A **quick message** to the stage still shows over a slide, so a speaker always sees it, on groups with **Shows cues** on. A cue over a slide is a band across the bottom (or the top), with the slide's words moved up to make room.
+**Clear gives back what each screen showed before,** unless you chose another Standby: the countdown, the clock, a cue or the end screen. A **quick message** to the stage still shows over a slide, so a speaker always sees it, on groups with **Shows cues** on. A cue over a slide is a band across the bottom (or the top), with the slide's words moved up to make room.
 
 A slide covers the countdown layouts, including Up next only, and the red overtime screen, but only on the screens in groups set to show Slides. Slides do not stop the service. The timer keeps counting under them.
 
-### Backgrounds and the look
+### Background and look
 
-The look is on the right of the page, under the preview and the buttons. One look is used for every slide. It is split into three rows, **Screens**, **Background** and **Look**. **Background** and **Look** start closed: tap a row, or press **Tab** then **Enter** or **Space**, to open it. This phone or PC remembers which you left open (not in backups), and a screen reader is told whether each row is open.
+The look is under the strip of four. One look is used for every slide. **Background**, **Look** and **Standby** start closed. Tap the one you want to open it.
 
-![The Slides page with the Background row open on Nature, and the Look row below it](assets/images/slides-rows-open.png)
+![The Background section open under the strip: Designs, Nature, People and Your picture, with the twelve drawn designs as tiles and Mountain dusk chosen](assets/images/slides-rows-open.png)
 
-![The Slides page with the Background row open: the Nature photos, then the Look row](assets/images/slides-backgrounds.png)
+![The Background section open on Nature: a tile for each photo, with Photo credits under them, beside Today's plan and the slides of Amazing Grace](assets/images/slides-backgrounds.png)
 
 | Choice | What it does |
 | --- | --- |
 | **Background** | The picker has **Designs**, **Nature**, **People** and **Your picture** as buttons along the top. **Designs** are twelve drawn looks (Black, Midnight, Aurora, Sunrise, Mountain dusk, Starry night, Candlelight, Ocean, Forest mist, Stained glass, Royal velvet and Linen). **Nature** and **People** are 23 photos that come with the app. Choose **Photo credits** to see who took them. **Your picture** is one photo from your own device. |
 | **Dim** | Darkens the background so words are easy to read. It starts at 70% and goes up to 90%. Linen has dark words and is never dimmed. |
-| **Text** | **S**, **M** or **L**. This is the largest size allowed. Words are as large as fit and never cut off. |
-| **Centre** or **Left** | Where the words sit. |
+| **Text size** | **S**, **M** or **L**. This is the largest size allowed. Words are as large as fit and never cut off. |
+| **Verses per slide** | **Fill the screen**, **One verse**, **Two** or **Three**, for Bible passages. |
+| **Align** | **Centre** or **Left**: where the words sit. |
 | **Motion** | **Still**, or **Gentle**: a slow zoom, drift or shimmer, twinkling stars or rising embers. Gentle is never used when **Reduced motion** is on. |
+| **Drop shadow** | A switch, **on** to begin with. A soft shadow sits behind the words, and a tighter, darker one right under their edges, so they stand out from a bright sky or a busy photo. Turn it off for no shadow at all. |
 | **Countdown in the corner** | A small countdown on the slide while a service runs. In overtime it turns into a red chip with the time over, for example +0:42. |
 
-Three slides, three looks. The first is the Aurora design:
+**Drop shadow** is for the words of songs, Bible verses and announcements, and for the Welcome, Sermon title and church name on a standby. It looks the same on a phone and on a hall screen. Linen, with dark words on pale paper, never has one. The countdown, the cue band and the clock are not changed. A phone running an older version keeps the lighter shadow it had.
 
-![A song on the Aurora design, one of the twelve drawn backgrounds](assets/images/slides-aurora.png)
+![A Bible slide on a bright lake photo with Drop shadow on: the words have a soft dark edge and read clearly](assets/images/slides-shadow-on.png)
+
+![The same slide with Drop shadow off: the white words are harder to read against the bright sky](assets/images/slides-shadow-off.png)
+
+Three more slides, three more looks. The first is a photo from the Nature group, the second is Linen, and the third has the countdown in the corner:
 
 ![A song on the Northern lights photo, from the Nature group](assets/images/slides-photo.png)
 
@@ -1650,15 +1736,146 @@ Three slides, three looks. The first is the Aurora design:
 
 - **The screen stays awake while a slide is showing.** With **Keep screen awake** on **While a service is running**, a slide or Black on a screen holds the device awake. When you clear it, it lets go.
 - **The page follows your Finish.** The page is cards like Live and Settings, in the Finish you chose. The slides themselves never use a finish.
-- **Typing in the editors keeps working.** In Add or Edit a song, Add Bible verses and Add an announcement, clearing a box and quickly typing the same words again could once break the preview beside the form, so that the boxes stopped taking your typing and **Tab** no longer moved. That is fixed, and so is the same fault when you press **Next** and **Previous** quickly.
 - **Ending a service keeps everything.** The Library and the look stay as they were.
-- **Backups carry the Library and the look.** Your picture is not in a backup. A backup that has songs in it needs 0.38.0 or later to open. A backup with none opens as before.
+- **Backups carry the Library, the look and your Standby and Panic choices.** Your picture is not in a backup. See [Plan the service and keep the Library](#16-plan-the-service-and-keep-the-library) for which backups need 0.40.0.
 - **An older screen keeps the countdown.** A phone, tablet or web screen on an earlier version does not know slides. It keeps showing the countdown, and a paired screen on an older version shows the countdown for **Slides and timer** too.
 - **Lock controls** greys out the slide buttons.
 
 Test the slides on the real screens before the service. Look at the room, not only at the preview on your phone.
 
-## 16 — Adjust the plan without losing control
+## 16 — Plan the service and keep the Library
+
+**Today's plan is the list of songs, passages and announcements for this service, in order.** The Library keeps everything you have ever saved. This lesson shows how to put the plan together before the service, step through it during the service, and keep a large Library tidy. It needs app **0.40.0**. Before it, the Slides page had a short list called Ready. Today's plan replaces it.
+
+### Today's plan
+
+The plan is in the middle of the Slides page, above the slides. On a phone it is a card under the picture, so what is on the screens is the first thing you see.
+
+![Today's plan on a PC with six items: Holy, Holy, Holy done, Amazing Grace on the screens, Psalm 23:1-3 marked NEXT, a youth camp announcement, Romans 8:28-30 and Great Is Thy Faithfulness, each with move up, move down, a menu and Send](assets/images/slides-plan.png)
+
+**Add things to the plan.**
+
+- **A song, announcement or saved passage:** use the plus button on its row in the Library. Once it is in the plan the button shows a tick. Adding something that is already there leaves it where it is.
+- **A Bible passage you found by search:** press **Ctrl+Enter**, or use the small button on the result. If **Enter sends to the screens** is off, **Enter** or a tap does it. A passage you showed with **Enter** can be added with **Add to plan** beside its title.
+- **The preacher's references:** see below.
+
+A plan holds up to 40 items.
+
+**One line for each item.** From the left: the drag dots, its number (a tick once it has been shown), a small picture for the kind, the title with one grey line under it, **NEXT** if it is the one coming up, then **move up**, **move down**, a **⋮** menu and **Send**. The title is cut short when the row is narrow, so the buttons never drop onto a second line. Hold the pointer on a title to read it whole. The row on the screens is outlined and says **On the screens**. A row that has been shown is dimmed with a tick.
+
+![Today's plan on a phone: six rows, each with its number or tick, title, a menu and Send, and Next in plan: Psalm 23:1-3 above the buttons along the bottom](assets/images/slides-plan-phone.png)
+
+On a narrow phone, **Move up** and **Move down** are the first two lines of the row's **⋮** menu instead.
+
+**What each row can do.**
+
+| Control | What it does |
+| --- | --- |
+| **Send** | Shows the item on the screens. For a song, it is the first slide. |
+| **Move up**, **Move down** | Move the row one place. They work with a finger or the keyboard. |
+| **⋮** on a passage | **+ next verse**, **Whole chapter**, **Save to Library** and **Remove from the plan**. |
+| **⋮** on a song or announcement | **Edit** and **Remove from the plan**. |
+| **Drag** | Drag the row to a new place. On a computer, press on the row anywhere and drag. On a phone, press and hold the row, then drag, so swiping still scrolls the page. |
+
+Removing an item says so with **Undo**. **+ next verse** and **Whole chapter** add to the passage. If it is on the screens, it keeps its slide and the screens get the new words. **Save to Library** keeps a passage so you can find it again.
+
+**The plan's menu** is the **⋮** at the top right of the plan. It holds **Paste the preacher's references…**, **Save as a set** (while the plan has a Bible passage) and **Clear the plan**, which has **Undo**. An empty plan has no menu. It explains how to add things and keeps a **Paste the preacher's references** button in view.
+
+**Step through the plan on purpose.** **Next** still stops at the last slide of a song, and still walks on past a Bible passage. It never jumps to another item by itself. When you are ready for the next item, use **Next in plan**.
+
+- **Next in plan: Psalm 23:1-3** is a button above the plan on a computer, and in the bar along the bottom on a phone. The **N** key and **Next in plan** in Commands (Ctrl+K) do the same.
+- It offers the first item after the one on the screens that has not been shown yet. Items that are done are skipped, so a row is never both done and NEXT.
+- When everything has been shown, the button says **End of the plan** and does nothing.
+- You can still press **Send** on a row that is done.
+
+### Paste the preacher's references
+
+When the preacher sends the readings, paste them in.
+
+1. Open the plan's **⋮** menu and choose **Paste the preacher's references…**. In an empty plan, use the button.
+2. Paste or type the references, one on each line or separated by semicolons, such as `John 3:16; Rom 8:28-30, Ps 23`.
+3. Read the list under the box. Each line shows a tick and the passage as it will be shown, with "You typed …" if you typed it differently. A line the app could not understand shows a warning and says what to fix.
+4. Choose **Add**. (The button says how many, such as **Add 3 to the plan**.) The passages the app understood go on the end of the plan, in order. Lines that were not understood are left out, and they join the list when you fix them above.
+
+![Paste the preacher's references: John 3:16, Romans 8:28-30 and Psalm 23 understood, and two lines not understood, with what to fix, and a button Add 3 to the plan](assets/images/slides-plan-paste.png)
+
+The box knows short names (Rom, Ps), small spelling slips, "v." and "vv.", and a bare number after a reference, so `John 3:16, 18` means John 3:16 and John 3:18. It tells you when a chapter is not there: "There is no chapter 99 in Mark: it has 16 chapters."
+
+### Keep the readings together as a set
+
+**Save as a set** keeps the plan's Bible passages, in order, as one item on the **Bible verses** tab. Give it a name, such as the date and "sermon". In the Library, a set's plus button adds its passages to the plan in order. Its slides are the passages one after the other. You can also tick Bible verses in the Library and choose **Save as a set**.
+
+### A plan for one service
+
+- **It is kept on this phone or PC,** so closing the app, or a crash in the middle of a service, does not lose it. It is not in backups.
+- **It starts fresh each service.** When a service starts on a later day than the plan was made, the plan offers **Clear the plan** or **Keep it for today**. It is never cleared by itself. A plan made the evening before is safe until the service starts.
+- **Messages with a button, such as Undo, leave by themselves** after about six seconds. They have a small **x** to close them at once.
+
+### Keep the Library tidy
+
+The Library holds up to 2,000 items. It draws only the rows you can see, and finds what you type without a pause.
+
+![The Library sorted by Name, with the Archived and expired and hymn buttons switched on above the list: three hymns with their tags, and Old Rugged Cross marked Archived](assets/images/slides-library.png)
+
+**Sort.** Over the list, **Sort: Last used** puts the song you used most recently first, as it always did. Choose **Name** to put them in order of title. Your choice is remembered on this phone or PC.
+
+**Tags.** Give any item tags, such as hymn, Christmas or youth, in its editor, separated by commas. Under the list is a row of round buttons, one for each tag you use. Tap one to show only the items with that tag. Tap two and an item must have both. Each row also shows its tags.
+
+**Archive.** **Archive**, in a row's **⋮** menu, puts a song away without deleting it. It leaves the list but stays safe. **Archived and expired · 2** is a button that shows the items that are usually left out. **Unarchive** brings one back.
+
+**Change several at once.**
+
+1. Choose **Select** over the list. On a computer you can also **Shift+click** or **Ctrl+click** a row, or press **Ctrl+A** for every row shown. On a phone, press and hold a row.
+2. Tick the rows.
+3. Choose from the bar: **Add to plan**, **Add tag**, **Duplicate**, **Archive**, **Save as a set** (for Bible verses), **Export** or **Delete**. Delete asks first.
+4. Choose **Done** to leave Select.
+
+![Select in the Library: two rows ticked and a bar with Add to plan, Add tag, Duplicate, Archive, Export and Delete](assets/images/slides-library-select.png)
+
+**Undo.** Each change says what it did, with **Undo**. **Ctrl+Z** on the Slides page, or the undo button over the Library, takes back the last one. **Undo the last Library change** is in Commands. This works after deleting a single song too. The last 20 changes are kept until the app closes.
+
+**The Library by keyboard.** On the Slides page, when you are not typing in a box:
+
+| Keys | What it does |
+| --- | --- |
+| **Up**, **Down**, **Home**, **End** | Move a ring through the Library. |
+| **Enter** | Chooses the row. In Select it ticks the row. |
+| **F2** | Edits the row. |
+| **Delete** | Asks, then deletes the ticked rows, or the row with the ring, with **Undo**. |
+| **Ctrl+A** | Ticks every row shown. |
+| **Ctrl+Z** | Takes back the last Library change. |
+
+**Tab** reaches the list as one stop.
+
+**Dates on an announcement.** In the editor, an announcement can have a **Show from** day and an **Until** day, each with its own **×**. Before the first day and after the last, the announcement leaves the list by itself and waits under **Archived and expired**, marked "Starts 3 Dec" or "Expired 8 Nov". It can still be sent if you need it.
+
+![The announcement editor with Show from: 10 Nov and Until: 6 Dec, and a note that outside these days it leaves the Library list by itself](assets/images/slides-announcement-dates.png)
+
+**Go back to an earlier version.** Each time you save a song, Bible verses, set or announcement, the version before is kept. The last five of each are kept on this phone or PC, not in backups. **Restore an earlier version**, at the foot of the editor, puts one in the editor so you can look at it. Nothing changes until you choose **Save**.
+
+### Move the Library to another computer
+
+The **⋮** menu over the Library has **Export the library…** and **Import a library file…**. Both are also in Commands (Ctrl+K).
+
+- **Export** makes one file with every song, Bible verse, set and announcement. To export only some, choose **Select**, tick them and choose **Export**.
+- **Import** reads a file. If titles in the file are already in the Library, the app asks once: **Keep both**, **Replace** (the ones in the Library are kept as earlier versions) or **Skip them**. Everything else in the file is added.
+- **Undo** takes a whole import back.
+
+![The question when importing a library file: 1 item is in the library already, with Cancel, Skip them, Replace and Keep both](assets/images/slides-import-clash.png)
+
+### Older versions of the app
+
+A backup, or a saved setup, that uses tags, archived items, song sections, announcement dates or sets needs **0.40.0 or later** to open. An earlier version refuses it with its usual message and changes nothing, so nothing is lost. A backup that does not use any of them opens as before. The plan, Recent passages and earlier versions of songs are not in backups.
+
+### Practise it
+
+1. Add three songs and a passage to Today's plan. Press **Send** on the first, then **Next in plan** (or **N**) for the second.
+2. Paste `John 3:16; Rom 8:28-30, Ps 23` into **Paste the preacher's references**. Add them to the plan.
+3. Give two songs the tag **hymn**. Tap the tag to narrow the Library, then tap it again.
+4. Select two songs, choose **Archive**, then press **Ctrl+Z**.
+5. Save the plan's passages as a set.
+
+## 17 — Adjust the plan without losing control
 
 Use **Service timing overview** to notice drift early. Its estimated finish assumes future segments use their allocations; pauses, overtime and manual advances can change the actual finish.
 
@@ -1679,7 +1896,7 @@ After several comparable services, open **Reports › ⋮ › Timing insights**.
 
 Suggestions use median active duration rounded up. In **Program editor › Learn from previous services** (offered only when past services can suggest a duration), select only the suggestions you want and **Apply to draft**, then save. These are planning aids, not instructions to rush a speaker or evidence of why a service ran long.
 
-## 17 — Finish and hand over cleanly
+## 18 — Finish and hand over cleanly
 
 1. Confirm the service really is complete.
 2. Choose **End service** and confirm. In full screen, End service is in the control tray.
@@ -1714,7 +1931,7 @@ When a service with no end screen ends:
 
 To use an end screen again, choose **End screen** under **When the service ends** in a program, or under Default end screen in Settings › Display settings. If you choose the plain Hallelujah again it is kept. A paired phone or tablet on an earlier version shows the clock too, but a backup or program file with this setting needs 0.35 or later to open.
 
-## 18 — Read, export and print reports
+## 19 — Read, export and print reports
 
 Reports lists completed services as rows with a date badge, the length and start time, and an outcome chip: **On time**, **N min over** (amber) or **N min under** (blue), or "Partial" for an incomplete record. Rehearsals and saved Quick timers are labelled so they are not confused with real service timing. A finished service or segment is always on time, over or under in Reports; Live keeps "ahead" and "behind" for a service still running.
 
@@ -1787,7 +2004,7 @@ The PDF repeats table headings and reserves footer space on every page for **Chu
 
 Choose **Print** to continue to Android's print screen, or the Windows print window on a PC, and select a printer or **Save as PDF**, or **Share PDF** to send the sheet directly. Review the destination and final pages. Printing a program before it has run offers a **Service date**. Its calendar reads the date the way the app writes it, "Fri 20 Nov 2026", starts the week on Monday and takes a typed date as 20/11/2026. A PDF is an exported copy; later app changes do not update a file already shared.
 
-## 19 — Make the workspace yours
+## 20 — Make the workspace yours
 
 Open **Settings › Church profile**, or tap the logo or mark at the top left of any page. A preview of the page header sits at the top, then three sections and one **Save church profile** button.
 
@@ -1822,8 +2039,9 @@ Other useful settings:
 | Stage cues | Shared prepared cue buttons, with their effect and their formatting for the LED sign and for screens. |
 | Quick message presets | Saved rich messages for stage screens. |
 | Screens & devices | Pairing, saved devices, web screens, Requests from the stage, the Second screen on a PC, and Full screen on this phone. Each says which Screens group it is in, with a **Screens** button. |
+| Slides look | Not in Settings. Background, Dim, Text size, Verses per slide, Align, Motion, **Drop shadow**, Countdown in the corner, Standby and what Panic shows are on the Slides page, under **On the screens now**. See [Show words with Slides](#15-show-words-with-slides). |
 | Keep screen awake | One row that opens **While a service is running** (the default), **Always** or **Never**. See [Keep screen awake](#keep-screen-awake). It is not a guarantee against force-stop or power loss. |
-| Settings PIN | Optional lock for Settings, deleting and sign administration. See [Protect data and manage the LED device](#21-protect-data-and-manage-the-led-device). |
+| Settings PIN | Optional lock for Settings, deleting and sign administration. See [Protect data and manage the LED device](#22-protect-data-and-manage-the-led-device). |
 | About | Installed version, creator I-Proton, What's new, Check for updates, Check for updates automatically, Your data, Privacy policy, Guided practice, Diagnostics and the open-source licences. |
 
 Use **Search settings** at the top of Settings to find a page by name; "layout" finds Desktop layout on a PC, or Tablet layout on a large tablet, and "keyboard" finds Keyboard shortcuts.
@@ -1834,7 +2052,7 @@ The simulator display profile is a preview assumption until supported hardware i
 
 ### Finish
 
-The theme chooses the colours. The **finish** chooses what the app's background and panels look made of. It is in **Settings › Appearance › Theme**, under the themes.
+The theme chooses the colours. The **finish** chooses what the app's background and panels look made of. It is in **Settings › Appearance › Theme**, under the themes. **A new install starts on Cashmere,** at Full. Nothing changes for anyone already using the app: if you are on Flat or any other finish, you stay on it after an update, and a saved look that was Flat stays Flat. You can choose any finish, Flat included.
 
 ![Appearance on a PC: the Finish section with a picture tile for each finish and Walnut chosen, and a preview beside it](assets/images/finish-tiles.png)
 
@@ -1844,8 +2062,8 @@ Tap a picture tile to try it. The app behind the editor changes at once, and **S
 
 | Finish | What it looks like |
 | --- | --- |
-| **Flat** | Plain panels, as you have always had. Nothing about Flat changed. |
-| **Cashmere** | A soft knit with padded edges, no hard edges. |
+| **Flat** | Plain panels, no texture. |
+| **Cashmere** | A soft knit with padded edges, no hard edges. A new install starts here. |
 | **Denim** | Denim twill, with a stitched seam like raised thread. |
 | **Leather** | Embossed leather, stitched like Denim. |
 | **Glass** | Frosted panes over soft fields of coloured light from your theme, with a bright edge where the light comes in. |
@@ -1866,7 +2084,7 @@ The tiles are in that order: Flat, then the cloths (Cashmere, Denim and Leather)
 - **Strength** has **Subtle** and **Full**. A finish now shows at **Full** until you choose otherwise, except **Walnut**, **Oak** and **Carbon fibre**, which start at **Subtle**. When you choose Subtle or Full yourself, that choice stays when you try another finish, and a small button offers the finish's own, for example **Glass looks best at Full**. Before 0.39.0 every install saved Subtle, chosen or not, so a Subtle saved before now counts as not chosen, once, and each finish shows at its own strength. A Full you chose is kept. Strength is greyed out while the finish is Flat.
 - **Words always sit on a panel and stay easy to read.** The texture shows in the gaps between panels, at the edges and on the header, and is quiet under text. Each finish takes its tint from your theme, built-in or custom, and is held back wherever it would make text, grey text or the accent harder to read than the plain theme. Pale themes get a paler material for that reason.
 - **High contrast switches it off.** Every finish is turned off, so outlines and text stay plain. The Finish section then says "High contrast is on, so panels stay plain."
-- **It never applies to stage screens.** Stage screens, the second screen, web screens, full screen, the stage picture in the simulator and the LED sign never use a finish. Nothing is sent to any other device.
+- **It never applies to stage screens.** Stage screens, the second screen, web screens, full screen, the stage picture in the simulator and the LED sign never use a finish. Nothing is sent to any other device. The shadow behind the words of a slide is not a finish: it is the **Drop shadow** switch in the Slides page's **Look**.
 - **The finish covers every page and every popup.** Programs, Reports, the program editor, Settings and all its pages, Screens & devices, Join a service, What's new and the lists on a phone are made of the finish, as Live's cards are. So are dialogs such as **End Sunday Service?**, bottom sheets, menus, the date and time pickers and **Commands** (Ctrl+K), with the finish's stitches or screws. The red **End service** button stays red. Tooltips and short messages take the finish's panel colour. The **Updated to …** and **Version … is available** notices, hints, the controls-locked notice and the service strip under the header are no longer flat dark cards on the material. The slides themselves never use a finish.
 - **Cards are made of the material too.** Small cards on a panel, such as the groups in Settings, are the same material as the panel, a little darker and calmer, with the finish's own edge: stitched on Denim and Leather, an inlaid lip on Walnut and Oak, a polished edge on Marble, a moulded rim on Plastic, a bevel and screws on Bridge console. The lines between rows are grooves, and the row under the pointer or the keyboard looks pressed in. Words stay as readable as on the panel.
 ![Settings on a phone in the Denim finish: the groups of rows are stitched cards set into the panel](assets/images/finish-cards-denim-phone.png)
@@ -1876,7 +2094,7 @@ The tiles are in that order: Flat, then the cloths (Cashmere, Denim and Leather)
 - **Nothing runs over a panel's edge.** On every finish, lists, rows and pictures stop just inside a panel's edge and fade softly under it as they scroll, instead of being drawn across it. On Denim and Leather the stitched seam is a frame inside the edge, and text and buttons pass softly under it.
 - **It is saved with the look.** The finish and its strength are part of the appearance, so **Save this look** keeps them. Like the rest of the appearance they stay on this device and are not in a backup, except inside a look you saved. Appearance saved before 0.37.0 opens as Flat, Subtle.
 - **The materials are photographs of the real thing** (brick, brushed steel, knit, denim, leather, walnut, oak, marble, carbon fibre, paper and moulded plastic, all from CC0 sources). Your theme still chooses the colours; the photograph only gives the texture, and it is held back wherever it would make words harder to read.
-- **A finish is no slower than Flat.** Each panel and background is drawn once and kept, so a tick of the clock or a scroll does not draw it again. Flat is exactly as it was.
+- **A finish is much lighter on the computer than before.** Each panel and background is drawn once and kept, so a tick of the clock or a scroll does not draw it again. From 0.40.0, scrolling and moving from page to page are lighter on Cashmere, Plastic, Bridge console and Glass. What a finish needs is made just after the app opens, so the first visit to Reports or Settings no longer stutters on an older computer. A finish can still feel a little less quick than Flat; if it does, choose **Flat**, which has no texture to draw.
 
 **Papery comes with Paper & Ink.** Whenever the theme is **Paper & Ink** or **Paper & Ink (blue)**, the app is drawn in **Papery**: a warm sheet of fine paper, and brighter panels like loose sheets with a short soft shadow, a crisp thin edge and square printed buttons. It is part of those themes, not a choice, so it is not a tile. With a Paper & Ink theme selected, the Finish section shows a short note in its place, and **Strength** still applies. The finish you had chosen is kept underneath and comes back with any other theme. A custom theme is not Paper & Ink, even with the same colours. **High contrast** still draws plain panels. Paper & Ink comes with its paper finish at **Full**.
 
@@ -1910,7 +2128,7 @@ The tiles are in that order: Flat, then the cloths (Cashmere, Denim and Leather)
 
 If the phone's screen goes dark on Live between services, that is the new default doing its job. Start the service and the screen is held again.
 
-## 20 — Connection recovery and troubleshooting
+## 21 — Connection recovery and troubleshooting
 
 Start with the destination badge, not repeated button presses. Identify whether the problem is the device's network, the app's connection, a held output, or the receiver itself.
 
@@ -1946,10 +2164,20 @@ Start with the destination badge, not repeated button presses. Identify whether 
 | WRAP UP and other cues no longer show on the second screen or web screens | The group they are in, **Church Auditorium** to begin with, has **Shows cues** off, because those screens usually face the congregation. Open **Screens** and switch **Shows cues** on for that group. With it off, a group never shows cues or messages. |
 | A screen shows what another group shows | A screen is in exactly one group. Under **Screens · which group each is in**, choose the group you want for it. |
 | The keys do nothing on the Slides page | A box has the keyboard (click outside it), a window is open, or **Lock controls** is on. On Live the same keys run the timer, not the slides. |
-| A screen is stuck on a slide | Choose **Clear slide** (Esc on the Slides page, or on Live under the display preview). Every screen goes back to the countdown, the clock, a cue or the end screen. If Black is on, press **Black** again, or choose Clear slide. |
+| A screen is stuck on a slide | Choose **Clear** (Esc on the Slides page), or **Clear slide** on Live under the display preview. The screens show your Standby choice, which is the countdown until you pick another. If Black is on, press **Black** again, or choose Clear. If something else is wrong on every screen, press **P** for Panic, then **Backspace** (Go back) when it is safe. |
 | Your picture shows as Midnight on a stage screen | Your picture does not reach phones and tablets acting as stage screens. Choose a photo or a design for the slides. Your picture does show on the second screen, full screen and web screens. |
-| Bible verses say a chapter or book is wrong | The app says what to fix, for example "John 3 has 36 verses, so there is no verse 99." Misspelt books and spoken forms such as "John chapter three verse sixteen" are understood. When a short name could be several books, tap one under **Did you mean:**. For a translation other than the KJV, use **Paste your own**. |
-| A backup with songs or scenes will not open | Songs in the Library need 0.38.0 or later, and scenes need 0.39.0 or later, to open the backup. Update that device. |
+| Bible verses say a chapter or book is wrong | The app says what to fix, for example "John 3 has 36 verses, so there is no verse 99." Misspelt books and spoken forms such as "John chapter three verse sixteen" are understood. When a short name could be several books, such as `jo`, the search box lists them. For a translation other than the KJV, use **Paste from another translation** on the **Bible verses** tab. |
+| I pressed Enter on a passage and it did not show, or it went into Today's plan | That is the switch **Enter sends to the screens**, under the search box. On, **Enter** shows the passage and does not add it to the plan; **Ctrl+Enter** adds it without showing it. Off, **Enter** adds it to the plan. The small **i** beside the switch says what the keys do. The switch is kept on this phone or PC only. |
+| Typing a verse number searched for something else | A bare number follows the last passage only when that verse is in the chapter, so `250` is searched as a hymn number. After **Clear** on the RECENT line the app forgets the last passage. Type the book as well, such as `John 3:18`. |
+| Next went past the end of my Bible passage | That is on purpose. After the last slide, **Next** goes on one verse at a time, and a gold **Beyond the passage** tag shows on your page. **Previous** goes back the same way. The footer on the screens says the passage you asked for on the left and the verses showing on the right. |
+| The words are hard to read on a bright picture | Open **Look** under **On the screens now**. Check **Drop shadow** is on, which it is to begin with, and raise **Dim**. Linen has dark words on pale paper and has no shadow. A phone on an older version keeps the lighter shadow it had. |
+| Panic or Clear shows the wrong screen | Panic follows **Panic shows**: press and hold the Panic button, or right-click it, to choose. A choice that cannot be shown, such as Logo with no logo, shows what Automatic would. Clear follows the choice in **Standby**. Screens set to **Slides and timer** keep their timer. |
+| Paste the preacher's references leaves some lines out | The list under the box marks each line it could not understand and says what to fix. Lines not understood are left out. Fix them in the box and they join the list. A chapter or verse that does not exist is a line not understood. |
+| The plan offers to be cleared when a service starts | The plan is from an earlier day. Choose **Clear the plan**, or **Keep it for today**. It is never cleared by itself. |
+| Today's plan says End of the plan | Every item has been shown, so there is nothing for **Next in plan** to offer. Press **Send** on a row to show it again. |
+| A song I deleted by mistake | Press **Ctrl+Z** on the Slides page, or **Undo** in the message. The message leaves after about six seconds, but Ctrl+Z, the undo button over the Library and **Undo the last Library change** in Commands still work. |
+| A song or announcement is missing from the Library | It may be archived, or an announcement may be outside its **Show from** and **Until** days. Choose **Archived and expired** over the list. Also check no tag is switched on. |
+| A backup with songs, scenes or newer Library features will not open | Songs in the Library need 0.38.0 or later, scenes need 0.39.0 or later, and a Library that uses tags, archived items, song sections, announcement dates or sets needs 0.40.0 or later. Update that device. |
 | No notification sound | Check Android permission, channel sound, volume, Do Not Disturb and Precise timing. Use **Test** under Sound and vibration. |
 | Warnings stop or the timer notification goes quiet with the screen off | Battery optimisation may pause warnings. Tap the battery hint on Live, or **Allow** on the Battery row in Ready for service, to open the Android setting. If background operation is unavailable, keep the app open. |
 | In full screen, a tap only shows Hold to unlock | The controls are locked. With Lock controls on, the gestures, the tray and every key do nothing. **Hold to unlock**, then try again. |
@@ -1995,9 +2223,11 @@ The LED connection tolerates brief health-check misses before reconnecting. Retr
 
 For an interruption during worship: keep one responsible operator in control, establish what the stage is actually seeing, restore connectivity, check the timer against the real activity, and restore current output once. A second person should not open another independent LED app and compete for the sign.
 
-## 21 — Protect data and manage the LED device
+## 22 — Protect data and manage the LED device
 
 Use **Settings › Backup & restore › Export backup** before changing devices or replacing a setup. Backups include saved programs (with version history), the segment library, the Slides Library and its look, cues, reports, preferences, saved looks and the church profile, including the logo and reduced banner.
+
+**A backup whose Slides Library uses tags, archived items, song sections, announcement dates or sets needs 0.40.0 or later to open.** An earlier version refuses it with its usual message and changes nothing. A backup that does not use them opens as before. Your Standby and Panic choices and the Verses per slide and Drop shadow settings travel with the look. Today's plan, Recent passages and the earlier versions of songs stay on the device. To move only the Library, use **Export the library…** on the Slides page; see [Plan the service and keep the Library](#16-plan-the-service-and-keep-the-library).
 
 **A backup that holds scenes needs 0.39.0 or later to open.** Screen groups and scenes travel in backups when you have scenes. Which screen is in which group stays on each device. **A backup that holds songs needs 0.38.0 or later to open.** Slides keep their Library and look in the backup. Your picture for the slide background is a file on that device, so it is not carried; a restored look that used it falls back to Midnight. A backup with no songs, verses or announcements is unchanged.
 
@@ -2021,7 +2251,7 @@ Describe the app version, output type, steps, expected result and actual result.
 
 For a performance problem, **Settings › About › Diagnostics › Record service metrics** records the next service on this device (memory, battery, smoothness, timer accuracy, warning timing and reconnections), then switches itself off. It records no service content or people, and nothing leaves the device until you tap **Share recording**.
 
-## 22 — Trainer session and readiness checklist
+## 23 — Trainer session and readiness checklist
 
 Suggested coached session: 10 minutes explaining roles and output, 15 minutes of simulator practice (guided practice is a good start), 15 minutes on the actual connected equipment (the PC, projector and clicker included, if you use them), then 10 minutes of recovery and reporting. These are teaching estimates, not app timers.
 
@@ -2038,7 +2268,8 @@ Suggested coached session: 10 minutes explaining roles and output, 15 minutes of
 - Agree who hosts and who has control; name and approve receivers deliberately.
 - If browsers will follow, check the guest code, team code and join slide are current.
 - Open **⋮ › Ready for service** on Live to review the app checklist. An isolated simulator test is not proof of physical delivery.
-- If you will show song words or Bible verses, put them in the Slides Library first. Look at each slide on the real screens, check which groups on the Screens page are set to show Slides, and know where **Clear slide** is. Try a scene if you will change screens during the service.
+- If you will show song words or Bible verses, put them in the Slides Library first and line them up in Today's plan. Look at each slide on the real screens, check which groups on the Screens page are set to show Slides, and know where **Clear** is. Try a scene if you will change screens during the service.
+- On the Slides page, check what **Standby** shows after Clear and what **Panic** shows. Check the words are easy to read on the real screen with **Drop shadow** and **Dim**. Check the plan is for today: clear last week's, or keep it. Tell the operator that **P** is Panic and **Backspace** is Go back.
 - Review stage-message recipients and screen groups; do not use a real congregation-facing screen for an unannounced test.
 
 ### During the service
@@ -2049,7 +2280,7 @@ Suggested coached session: 10 minutes explaining roles and output, 15 minutes of
 - Lock the controls when you step away; unlock with Hold to unlock.
 - Keep cues concise; target rich messages carefully and distinguish delivery from Seen.
 - Answer stage requests promptly with Acknowledge, Dismiss or Add 2 min.
-- When a song ends, choose **Clear slide**. Never leave a slide on the screens by accident.
+- When a song ends, choose **Clear**. Never leave a slide on the screens by accident. If the wrong thing is on the screens, press **P**, then **Backspace** to go back.
 - Check any disconnected/stale/held indication before assuming output is current.
 - Keep the host powered; control handover does not move the service to another device. Do not close the app's window on a PC during the service.
 
@@ -2093,18 +2324,23 @@ Ask the learner to demonstrate each task with the simulator first:
 | Keep screen awake | Names the three choices, says which is the default, and says what always stays awake. |
 | Message that is too wide for a sign | Sends a wide **Static** message to a stage screen, reads the note, and says what to change before using a sign. |
 | Check this service | Runs the check on a program, names a warning that cannot fire and says why, and explains that nothing reached the stage. |
-| Add a song | Adds a song on the Slides page with two verses and a chorus, sees the slides it makes, uses **Lines on a slide**, saves it and finds it again with search. |
-| Bible verses | Finds John 3:16-18 in the KJV, saves it, and explains that another translation needs **Paste your own**. Types a reference with a slip, such as Jhon 3 16, and taps **Did you mean:** for Jo 3:1. |
-| Search the Bible | Searches by a few words, puts a passage in Ready, sends it, and uses **Whole chapter**. |
-| Show a slide | Clicks a slide, moves with Next and Previous, uses Black and Clear slide, and says which slide is ringed and which is dashed. |
-| Slides on stage | Sets the Stage group to Slides, shows that a stage screen then shows the words, and that **Clear slide** gives back the countdown. |
-| Slides keys | Uses the right arrow, Space, Esc and B on the Slides page, and says what Space and the arrows do on Live instead. |
-| Slides look | Changes the background, Dim, Text size, Centre or Left and Motion, and explains why Your picture shows Midnight on a stage screen. |
+| Add a song | Pastes a whole song on the Slides page, sees it split into sections, sets the **Order of play** so the chorus follows each verse, uses **Most lines on a slide**, saves it and finds it again with search. |
+| Bible verses | Finds John 3:16-18 in the KJV, shows it with Enter, then types just `18` to stay in the chapter. Explains that another translation needs **Paste from another translation**. Types a reference with a slip, such as Jhon 3 16. |
+| Search the Bible | Searches by a few words, shows a passage with Enter, adds another to Today's plan with Ctrl+Enter, and uses **Whole chapter** from its menu. |
+| Carry on past a passage | Shows a passage, presses Next past its last verse, says what the footer on the screens shows on the left and on the right, and uses Previous to come back. |
+| Today's plan | Adds two songs and a passage to the plan, sends one, steps on with **Next in plan** (N), and says why a row that is done is never NEXT. |
+| The preacher's references | Pastes `John 3:16; Rom 8:28-30, Ps 23` into **Paste the preacher's references**, reads which lines were understood, adds them, and saves them as a set. |
+| Keep the Library tidy | Sorts by Name, gives songs a tag, archives one, selects two and archives them, and takes it back with Ctrl+Z. |
+| Standby, Panic and Go back | Chooses what the screens show after Clear, presses P, presses and holds Panic to choose what it shows, and uses Backspace to go back. |
+| Show a slide | Clicks a slide, moves with Next and Previous, uses Black and Clear, and says which slide is ringed and which is dashed and what LIVE, STANDBY and BLACK mean. |
+| Slides on stage | Sets the Stage group to Slides, shows that a stage screen then shows the words, and that **Clear** gives back what the screens showed (the countdown unless Standby says otherwise). |
+| Slides keys | Uses the right arrow, Space, Esc, B, P, Backspace and N on the Slides page, and says what Space and the arrows do on Live instead. |
+| Slides look | Changes the background, Dim, Text size, Verses per slide, Centre or Left and Motion, turns **Drop shadow** off and on over a bright picture, and explains why Your picture shows Midnight on a stage screen. |
 | Warning editor | Adds a warning, chooses Operator only or Operator and stage, and explains when it fires. |
 
 The learner should be able to perform the routine controls and explain when to call the experienced operator. Repeat the exact church equipment setup before independent operation; a simulator pass alone is not the equipment check.
 
-## 23 — Quick reference and knowledge check
+## 24 — Quick reference and knowledge check
 
 | Term | Remember it as |
 | --- | --- |
@@ -2123,7 +2359,7 @@ The learner should be able to perform the routine controls and explain when to c
 | NOW band | The band across the top of a stage screen with the segment name large and the speaker quieter. |
 | Flip clock | The time of day on a stage screen, on cards that fold over, with the weekday and date. 12 hour has AM and PM tiles; 24 hour has none. |
 | Overtime alert | A setting in Display settings: Gentle, Strong (the default) or Strongest, for how strongly stage screens show overtime. |
-| Finish | The material of the app's background and panels, chosen in Settings › Appearance › Theme. Flat is the default; Strength is Subtle or Full, and most finishes start at Full. It covers every page and popup, and is never on stage screens or the LED sign. |
+| Finish | The material of the app's background and panels, chosen in Settings › Appearance › Theme. A new install starts on Cashmere; Flat is plain panels with no texture. Strength is Subtle or Full, and most finishes start at Full. It covers every page and popup, and is never on stage screens or the LED sign. |
 | Papery | The finish that always comes with the Paper & Ink themes. It is not a tile. |
 | Slides | The page, second after Live, that puts song words, Bible verses and announcements on the screens. |
 | Screens | The page where every stage screen is sorted into groups, and one tap sets what a group shows. A button on Live on a phone. |
@@ -2131,14 +2367,21 @@ The learner should be able to perform the routine controls and explain when to c
 | Scene | A saved choice for every group, set with one tap, or by a program segment that names it. |
 | Shows cues | A switch on each group. Off, its screens never show cues, warnings or quick messages. Church Auditorium starts off. |
 | Slides and timer | A choice for a group: the slide's words large on the left, the countdown and the next slide on the right. |
-| Ready (Slides) | The short list on the Slides page that holds passages you found by searching the Bible, until you press Send. |
+| Today's plan | The list on the Slides page of the songs, passages and announcements for this service, in order. Each row has Send. It is kept on the device, for one service, and is not in backups. |
+| Next in plan | The button, and the N key, that shows the first item of Today's plan not shown yet. |
 | Library | The list on the Slides page that keeps every song, set of Bible verses and announcement for every service. |
 | Slide | One screen of words. A blank line in a song starts a new one. |
-| Clear slide | Takes the slide off. Every screen goes back to what it showed before. |
+| Clear, Clear slide | Takes the slide off. The screens show the Standby choice, which is what they showed before until you pick another. **Clear** is on the Slides page; **Clear slide** is on Live. |
+| Standby | What the screens showing Slides show after Clear: Logo, Welcome, Clock, Countdown or Sermon title. |
+| Panic | The P key or button. It puts a safe screen on every screen at once. Hold the button, or right-click it, to choose what it shows. |
+| Go back | The Backspace key or button. It puts the screens back as they were before the last change. |
+| Drop shadow | A switch in Look, on to begin with, that puts a shadow behind the words of a slide so they read on a bright picture. |
+| Set | Bible passages kept together, in order, as one item in the Library. |
+| Archive | Puts a Library item away without deleting it. It waits under Archived and expired. |
 | Message group | A paired screen's own group for Quick messages (General, Preacher, Choir, Media desk). Not the same as a Screens group. |
 | Black | Turns the screens black while the slide waits. Press it again to bring the slide back. |
 | Dim | How dark the background is behind the words. It starts at 70%. |
-| Paste your own | Adds Bible verses from a translation other than the KJV, with its own reference. |
+| Paste from another translation | Adds Bible verses from a translation other than the KJV, with its own reference. On the Bible verses tab. |
 | Keep screen awake | A setting with three choices: While a service is running (the default), Always or Never. A stage screen always stays on. |
 | Quick message | A richer temporary message for selected stage screens. |
 | Web screen | A browser on the same Wi-Fi following the service; it cannot control it. |
@@ -2200,26 +2443,40 @@ The learner should be able to perform the routine controls and explain when to c
 37. You press Space on the Slides page. What happens? **The next slide shows. On Live, Space asks to pause the timer. A key never does the other thing's job.**
 38. Why does a stage screen still show the countdown after you show a slide? **Its group on the Screens page is not set to Slides or Slides and timer. Nothing covers a speaker's countdown unless you set that group to show slides.**
 39. Does the LED sign show slides? **No. The LED sign never shows slides.**
-40. What does Clear slide give back? **Exactly what each screen showed before: the countdown, the clock, a cue or the end screen.**
-41. Which translation comes with the app? **The King James Version. Other translations are under copyright; use Paste your own.**
+40. What does Clear slide give back? **What the screens show on Standby, which is exactly what each screen showed before (the countdown, the clock, a cue or the end screen) until you choose Logo, Welcome, Clock or Sermon title. On the Slides page it is the Clear button; on Live it is Clear slide.**
+41. Which translation comes with the app? **The King James Version. Other translations are under copyright; use Paste from another translation.**
 42. Does Your picture show on a phone acting as a stage screen? **No. It shows Midnight there. It shows on the second screen, full screen and web screens.**
 43. You choose Timer and up next for the Stage group. What changes? **Every screen in the Stage group changes at once, with no question. A screen in another group does not.**
 44. A new phone is paired for the first time. Which group does it join? **The group marked default for new screens, Stage to begin with.**
 45. WRAP UP is sent but the projector shows no cue. Why? **The projector's group, Church Auditorium to begin with, has Shows cues off. Switch it on on the Screens page.**
 46. A program segment names a scene. What happens when it starts? **Every group changes to what the scene saved. You can still change any group by hand afterwards.**
 47. A new program is made. What does it show when the service ends? **The clock. A new program starts on Clock; choose End screen for words.**
-48. You type Jo 3:1 in Add Bible verses. What does the app do? **It does not guess. Did you mean: offers Job, Joel, John, Jonah and Joshua as buttons.**
-49. A Bible passage is found by search. How does it reach the screens? **Enter puts it in Ready, then Send shows it like a slide from the Library. Ctrl+Enter sends at once.**
+48. You type `jo` in the search box. What does the app do? **It does not guess. It lists the books that start that way: Job, Joel, John, Jonah and Joshua.**
+49. A Bible passage is found by search. How does it reach the screens? **Press Enter, or tap the result, with Enter sends to the screens on. It goes to the screens at once and is not added to Today's plan. Ctrl+Enter adds it to the plan without showing it.**
+50. You showed John 3:16-18. What does typing 18 do? **It means John 3:18, in the same book and chapter. The box says Showing John 3:18. A number that is not a verse of that chapter, such as a hymn number, is searched as before.**
+51. You press Next on the last verse you asked for. What happens? **Next goes on one verse at a time. A gold Beyond the passage tag shows on your page, and the footer on the screens says the passage you asked for on the left and the verse showing on the right.**
+52. Verses per slide is set to Fill the screen. How many verses are on a slide? **As many whole verses as read well, never past the passage you asked for. It applies to King James passages.**
+53. What does Panic do, and how do you choose what it shows? **It puts a safe screen on every screen at once. Press and hold the Panic button, or right-click it, then choose Automatic, Logo, Sermon title, Welcome, Clock or Black.**
+54. You pressed Clear and the screens went to the countdown. How do you make them show the logo instead? **Open Standby in the strip under On the screens now and choose Logo. It is greyed out until the church has a logo in Church profile.**
+55. You pressed the wrong button on the Slides page. How do you undo it? **Press Backspace, or Go back. It puts the screens back as they were before the last change. The last 30 changes are kept.**
+56. A row in Today's plan has a tick. Can it be NEXT? **No. Next in plan and NEXT skip what has been shown. When everything has been shown the button says End of the plan.**
+57. Does Today's plan clear itself on Monday? **No. When a service starts on a later day than the plan was made, it offers Clear the plan or Keep it for today. It is never cleared by itself.**
+58. You deleted three songs by mistake. How do you get them back? **Press Ctrl+Z on the Slides page, or use the undo button over the Library. Each change says what it did with Undo, though the message leaves after about six seconds.**
+59. Does a song have to be typed again for each chorus? **No. Type each section once and set the Order of play. A chorus can play after every verse.**
+60. What does Drop shadow do, and is it on? **It puts a shadow behind the words so they stay readable on a bright picture. It is on to begin with. Turn it off in Look for no shadow.**
+61. Which backups need 0.40.0 or later? **A backup whose Library uses tags, archived items, song sections, announcement dates or sets. An earlier version refuses it and changes nothing.**
 
 ### Current scope
 
-This guide covers version 0.39.0 on Android and Windows. An earlier version does not have what the release notes list under 0.39.0. An iOS or Mac app and universal LED compatibility are not provided; browsers can only follow a service as web screens, never control it. The original Matrix glyphs and square-matrix glyphs are unchanged. Tinos is bundled; installed/imported font loading is not part of the workflow. LED countdowns, segments and Quick timers stay within 59:59.
+This guide covers version 0.40.0 on Android and Windows. An earlier version does not have what the release notes list under 0.40.0. An iOS or Mac app and universal LED compatibility are not provided; browsers can only follow a service as web screens, never control it. The original Matrix glyphs and square-matrix glyphs are unchanged. Tinos is bundled; installed/imported font loading is not part of the workflow. LED countdowns, segments and Quick timers stay within 59:59.
 
-Physical checks have established the supported W2 countdown, expected one-blink transitions, scrolling warnings returning to the current timer, and Next segment after overtime. Full-service endurance, power-loss acceptance and controller administration writes still require controlled hardware validation. Web screens, guided practice, Quick timer, stage requests and the other features added from 0.19 to 0.39 are described here from the app's release notes and on-screen wording; behaviour on your phones, PCs, routers, browsers and projectors has not been verified by this handbook, so hands-on testing of that release remains the user's responsibility.
+Physical checks have established the supported W2 countdown, expected one-blink transitions, scrolling warnings returning to the current timer, and Next segment after overtime. Full-service endurance, power-loss acceptance and controller administration writes still require controlled hardware validation. Web screens, guided practice, Quick timer, stage requests and the other features added from 0.19 to 0.40 are described here from the app's release notes and on-screen wording; behaviour on your phones, PCs, routers, browsers and projectors has not been verified by this handbook, so hands-on testing of that release remains the user's responsibility.
 
 **Screens and the new finishes are described from the release notes and the app's own previews.** How groups, scenes and Slides and timer look on your own screens, how the finishes run on your own PC, and how the new Windows installer looks on a real PC have not been checked by this handbook. Rehearse them on your own equipment.
 
 **Slides are described from the release notes and the app's own previews.** How the words fit on your projector, and how the second screen, web screens and paired stage screens draw them, have not been checked by this handbook. Look at every slide on the real screens before the service.
+
+**The Slides page in 0.40.0 has not been tried by this handbook on real phones, PCs and screens.** That covers Today's plan, dragging a row, holding Panic, the shadow behind the words, Next going on past a passage, the Standby screens, and exporting and importing a Library file with the file window on your own phone or PC. The pictures are the app's own previews, with sample songs and a sample church. The screenshots show the Flat finish, though a new install starts on Cashmere. Rehearse them on your own equipment, and try Panic and Go back before the service so you know where they are.
 
 **The Windows app is new.** Its installer is not code-signed, so Windows warns before it runs. The second screen, the mini timer, full screen, the countdown beside the clock and **Download and install** depend on how Windows, your graphics driver and your screens behave. Rehearse the exact PC, projector and clicker before a service, and keep a phone with the same programs as a fallback.
 
