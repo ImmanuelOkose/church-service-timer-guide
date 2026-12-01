@@ -12,11 +12,11 @@ from pathlib import Path
 import markdown
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.39.0"
-UPDATED = "24 November 2026"
+VERSION = "0.40.0"
+UPDATED = "1 December 2026"
 GROUPS = [(0, 5, "Begin here"), (5, 9, "Connect the room"),
-          (9, 17, "Run the service"), (17, 21, "Review & maintain"),
-          (21, 23, "Train your team")]
+          (9, 18, "Run the service"), (18, 22, "Review & maintain"),
+          (22, 24, "Train your team")]
 SUMMARIES = [
     "Know the places in the app on a phone and a PC, the operator clock and what a display acknowledgement really means.",
     "Install the app on a phone or tablet, allow what it asks for, keep every device on the same version and choose how it checks for updates.",
@@ -32,7 +32,8 @@ SUMMARIES = [
     "Every key that works on Live, the Commands list, and how to test a clicker or foot pedal.",
     "Prepare one-tap instructions, give them an effect and a look for screens and the sign, and set warnings by time remaining.",
     "Target stage screens, format the message and request explicit Seen.",
-    "Keep songs, Bible verses and announcements in a Library, search the Bible, show them one slide at a time, and choose which screens and which background they use.",
+    "Show songs, Bible passages and announcements one slide at a time: type a song in sections, show a passage with Enter, carry on past it, use Standby, Panic and Go back, and choose the background and look.",
+    "Line up the songs and readings for this service in Today's plan, paste the preacher's references, step on with Next in plan, and keep a large Library tidy with tags, Archive, Select and Undo.",
     "Review future timing changes and learn from comparable completed services.",
     "End once, save the report and recover cleanly from a saving failure.",
     "Read the record, filter by date, add review notes, export it, and print the right copy with notes kept private.",
